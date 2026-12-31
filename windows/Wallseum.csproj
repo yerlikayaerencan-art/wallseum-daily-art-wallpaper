@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <AssemblyName>Wallseum</AssemblyName>
+    <RootNamespace>Wallseum</RootNamespace>
+    <Version>1.9</Version>
+    <Product>Wallseum</Product>
+    <AssemblyTitle>Wallseum</AssemblyTitle>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <DebugType>none</DebugType>
+    <NoWarn>$(NoWarn);CS0649</NoWarn>
+    <GenerateSupportedRuntime>true</GenerateSupportedRuntime>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <AutomaticallyUseReferenceAssemblyPackages>false</AutomaticallyUseReferenceAssemblyPackages>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Checks)' == 'true'">
+    <DefineConstants>$(DefineConstants);CHECKS</DefineConstants>
+  </PropertyGroup>
+  <!-- Paylaşım klasöründe eserler bir üst klasördedir; derlemede programın yanına kopyalanır. -->
+  <ItemGroup Condition="Exists('../Catalog.json')">
+    <None Include="../Catalog.json" Link="Veri/Catalog.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../Art/*.jpg" Link="Veri/Art/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../Previews/*.jpg" Link="Veri/Previews/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="src/*.cs" />
+    <EmbeddedResource Include="app.ico" LogicalName="app.ico" />
+    <Reference Include="System.Runtime.Serialization" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net48" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+</Project>

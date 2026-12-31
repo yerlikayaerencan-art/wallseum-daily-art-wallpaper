@@ -1,0 +1,42 @@
+name: Release from a finished build
+
+# Makes a draft release from the packages of an earlier successful build of the same commit.
+on:
+  workflow_dispatch:
+    inputs:
+      run:
+        description: Run number of the finished build
+        required: true
+      tag:
+        description: Existing tag, such as v1.9
+        required: true
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RUN: ${{ inputs.run }}
+      TAG: ${{ inputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: refs/tags/${{ inputs.tag }}
+      - name: Check that the build passed and matches the tag
+        run: |
+          test "$(gh run view "$RUN" --json conclusion --jq .conclusion)" = success
+          test "$(gh run view "$RUN" --json headSha --jq .headSha)" = "$(git rev-parse HEAD)"
+      - name: Package
+        run: |
+          gh run download "$RUN" -n windows-app -D package/Wallseum
+          gh run download "$RUN" -n mac-app -D .
+          cp LICENSE.md package/Wallseum/LICENSE.txt
+          cp KAYNAKLAR.md package/Wallseum/KAYNAKLAR.txt
+          cp windows/README.md package/Wallseum/OKU.txt
+          (cd package && zip -qr ../Wallseum-Windows.zip Wallseum)
+          sha256sum Wallseum-*.zip > SHA256SUMS.txt
+          gh release create "$TAG" Wallseum-Mac.zip Wallseum-Windows.zip SHA256SUMS.txt --verify-tag --draft --title "Wallseum ${TAG#v}" --notes-file docs/release-notes.md

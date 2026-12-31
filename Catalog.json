@@ -1,0 +1,2178 @@
+[
+  {
+    "id": 500001,
+    "title": "Yıldızlı Gece",
+    "artist": "Vincent van Gogh",
+    "year": "1889",
+    "note": "Van Gogh bu manzarayı Haziran 1889’da, Saint-Rémy’deki akıl hastanesinde kaldığı odanın doğuya bakan penceresinden yola çıkarak yaptı. Gökteki parlak ışıklardan biri o günlerde gerçekten görünen Venüs; alttaki köy ise hayal ürünü. Bugün en tanınan tablolardan biri, ama Van Gogh onu kardeşi Theo’ya yazdığı mektuplarda başarısız saymıştı.",
+    "museum": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+    "movement": "postimpressionism",
+    "storySource": "https://www.moma.org/collection/works/79802",
+    "titles": {
+      "en": "The Starry Night",
+      "fr": "La Nuit étoilée"
+    },
+    "sources": [
+      {
+        "title": "The Starry Night",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/The_Starry_Night"
+      }
+    ],
+    "notes": {
+      "en": "Van Gogh based this scene on the view from his east-facing window at the asylum in Saint-Rémy, in June 1889. One of the bright lights in the sky is Venus, which really was visible then; the village is invented. It is now among the best-known paintings in the world, yet in letters to his brother Theo he called it a failure.",
+      "fr": "Van Gogh s’est inspiré de la vue qu’il avait de sa fenêtre, à l’asile de Saint-Rémy, en juin 1889. L’une des lumières du ciel est Vénus, réellement visible à ce moment-là ; le village, lui, est inventé. C’est aujourd’hui l’un des tableaux les plus connus au monde, mais dans ses lettres à son frère Théo, il le jugeait raté."
+    }
+  },
+  {
+    "id": 500002,
+    "title": "Mona Lisa",
+    "artist": "Leonardo da Vinci",
+    "year": "yak. 1503–1519",
+    "note": "Portredeki kadının, Floransalı Francesco del Giocondo’nun eşi Lisa olduğu kabul edilir. Leonardo resmi aileye hiç teslim etmedi; üzerinde 1517’ye kadar çalışmış olabilir. Ölümünden sonra tablo Fransa Kralı I. François’ya geçti. 1911’de Louvre’dan çalınıp 1914’te bulunması, ününü bütün dünyaya yaydı.",
+    "museum": "https://commons.wikimedia.org/wiki/File:Mona_Lisa.jpg",
+    "movement": "renaissance",
+    "storySource": "https://collections.louvre.fr/en/ark:/53355/cl010062370",
+    "titles": {
+      "en": "Mona Lisa",
+      "fr": "La Joconde"
+    },
+    "sources": [
+      {
+        "title": "Mona Lisa",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/Mona_Lisa"
+      }
+    ],
+    "notes": {
+      "en": "The sitter is generally thought to be Lisa, wife of the Florentine Francesco del Giocondo. Leonardo never handed the portrait to the family and may have worked on it until 1517. After his death it passed to King Francis I of France. Its theft from the Louvre in 1911 and its recovery in 1914 made it famous everywhere.",
+      "fr": "On reconnaît généralement dans ce portrait Lisa, l’épouse du Florentin Francesco del Giocondo. Léonard ne l’a jamais remis à la famille et y a peut-être travaillé jusqu’en 1517. Après sa mort, il est passé à François Ier. Volé au Louvre en 1911 et retrouvé en 1914, il est alors devenu célèbre partout."
+    },
+    "years": {
+      "en": "c. 1503–1519",
+      "fr": "v. 1503–1519"
+    }
+  },
+  {
+    "id": 500003,
+    "title": "Venüs’ün Doğuşu",
+    "artist": "Sandro Botticelli",
+    "year": "yak. 1485",
+    "note": "Denizden yetişkin olarak doğan Venüs, dev bir deniz kabuğunun üstünde kıyıya varıyor. Soldaki rüzgâr tanrısı Zephyros onu üfleyerek karaya itiyor. Antik Çağ’dan beri mitolojik bir konu bu kadar büyük boyutta neredeyse hiç resmedilmemişti. Tabloyu kimin sipariş ettiği ise hâlâ tartışılıyor.",
+    "museum": "https://commons.wikimedia.org/wiki/File:El_nacimiento_de_Venus%2C_por_Sandro_Botticelli.jpg",
+    "movement": "renaissance",
+    "storySource": "https://www.uffizi.it/en/artworks/birth-of-venus",
+    "titles": {
+      "en": "The Birth of Venus",
+      "fr": "La Naissance de Vénus"
+    },
+    "sources": [
+      {
+        "title": "The Birth of Venus",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/The_Birth_of_Venus"
+      }
+    ],
+    "notes": {
+      "en": "Venus, born fully grown from the sea, reaches the shore on a giant shell. On the left, the wind god Zephyrus blows her towards land. Hardly any mythological scene had been painted on this scale since antiquity. Who ordered the picture is still debated.",
+      "fr": "Vénus, née adulte de la mer, atteint le rivage sur une coquille géante. À gauche, Zéphyr, dieu du vent, la pousse vers la terre. Depuis l’Antiquité, presque aucune scène mythologique n’avait été peinte dans un format aussi grand. On débat encore de l’identité du commanditaire."
+    },
+    "years": {
+      "en": "c. 1485",
+      "fr": "v. 1485"
+    }
+  },
+  {
+    "id": 500004,
+    "title": "İnci Küpeli Kız",
+    "artist": "Johannes Vermeer",
+    "year": "yak. 1665",
+    "note": "Bu bir portre değil, “tronie”: Hollanda resminde belirli bir kişiyi tanıtmayı amaçlamayan yüz çalışması. Kızın kim olduğu, hatta gerçekten yaşayıp yaşamadığı bilinmiyor. Bugün düz siyah görünen arka planda aslında yeşil bir perde olabilir; 2018’deki inceleme kumaş kıvrımlarına benzeyen izler buldu.",
+    "museum": "https://commons.wikimedia.org/wiki/File:Meisje_met_de_parel.jpg",
+    "movement": "baroque",
+    "storySource": "https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring/",
+    "titles": {
+      "en": "Girl with a Pearl Earring",
+      "fr": "La Jeune Fille à la perle"
+    },
+    "sources": [
+      {
+        "title": "Girl with a Pearl Earring",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring"
+      }
+    ],
+    "notes": {
+      "en": "This is not a portrait but a “tronie”, a Dutch study of a face that was not meant to identify anyone. Nobody knows who the girl was, or whether she existed at all. The plain dark background may once have been a green curtain: a 2018 study found traces that look like folds of cloth.",
+      "fr": "Ce n’est pas un portrait mais une « tronie », une étude de visage hollandaise qui ne cherche pas à représenter une personne précise. On ignore qui était la jeune fille, et même si elle a existé. Le fond sombre était peut-être un rideau vert : une étude de 2018 y a trouvé des traces semblables à des plis."
+    },
+    "years": {
+      "en": "c. 1665",
+      "fr": "v. 1665"
+    }
+  },
+  {
+    "id": 500005,
+    "title": "Gece Devriyesi",
+    "artist": "Rembrandt",
+    "year": "1642",
+    "note": "Adına rağmen sahne gece geçmiyor. Resim, Yüzbaşı Frans Banninck Cocq’un komutasındaki Amsterdam milislerini yola çıkarken gösteriyor. Rembrandt sıradan bir grup portresini ışık ve gölgeyle hareketli bir sahneye çevirdi. Kemerinde ölü bir tavuk taşıyan küçük kız, birliğin simgesini taşıyor.",
+    "museum": "https://commons.wikimedia.org/wiki/File:The_Nightwatch_by_Rembrandt_-_Rijksmuseum.jpg",
+    "movement": "baroque",
+    "storySource": "https://www.rijksmuseum.nl/en/whats-on/exhibitions/operation-night-watch",
+    "titles": {
+      "en": "The Night Watch",
+      "fr": "La Ronde de nuit"
+    },
+    "sources": [
+      {
+        "title": "The Night Watch",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/The_Night_Watch"
+      }
+    ],
+    "notes": {
+      "en": "Despite its title, the scene does not take place at night. It shows the Amsterdam militia of Captain Frans Banninck Cocq setting out. Rembrandt used light and shadow to turn an ordinary group portrait into a moment of action. The little girl with a dead chicken on her belt carries the company’s emblem.",
+      "fr": "Malgré son titre, la scène ne se passe pas la nuit. On y voit la milice d’Amsterdam du capitaine Frans Banninck Cocq se mettre en route. Par la lumière et l’ombre, Rembrandt a transformé un simple portrait de groupe en scène d’action. La fillette au poulet mort accroché à la ceinture porte l’emblème de la compagnie."
+    }
+  },
+  {
+    "id": 500006,
+    "title": "Öpücük",
+    "artist": "Gustav Klimt",
+    "year": "1907–1908",
+    "note": "Klimt bu tabloda yağlıboyanın yanında altın varak, gümüş ve platin kullandı. Erkeğin giysisinde köşeli desenler, kadınınkinde çiçekler var; ikisi çiçekli bir çayırın kenarında duruyor. Modelin Klimt’in yol arkadaşı Emilie Flöge olduğu söylenir, ama bunu kanıtlayan bir belge yok.",
+    "museum": "https://commons.wikimedia.org/wiki/File:Gustav_Klimt_016.jpg",
+    "movement": "artNouveau",
+    "storySource": "https://sammlung.belvedere.at/objects/6678/der-kuss-liebespaar",
+    "titles": {
+      "en": "The Kiss",
+      "fr": "Le Baiser"
+    },
+    "sources": [
+      {
+        "title": "The Kiss (Klimt)",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/The_Kiss_(Klimt)"
+      }
+    ],
+    "notes": {
+      "en": "Besides oil paint, Klimt used gold leaf, silver and platinum. The man’s robe has angular patterns, the woman’s has flowers, and the two stand at the edge of a blossoming meadow. The model is often said to be Klimt’s companion Emilie Flöge, but no document proves it.",
+      "fr": "En plus de l’huile, Klimt a employé de la feuille d’or, de l’argent et du platine. Le vêtement de l’homme est couvert de motifs anguleux, celui de la femme de fleurs ; tous deux se tiennent au bord d’un pré fleuri. On dit souvent que le modèle était Emilie Flöge, compagne de Klimt, mais aucun document ne le prouve."
+    }
+  },
+  {
+    "id": 500007,
+    "title": "Çığlık",
+    "artist": "Edvard Munch",
+    "year": "1893",
+    "note": "Munch bir gün batımında yürürken bulutların kan kırmızısına döndüğünü ve doğanın içinden geçen bir çığlık duyduğunu yazmıştı. Yani çığlık yalnız figürden değil, bütün manzaradan geliyor. Munch aynı görüntüyü iki kez boyayla, iki kez pastelle yaptı. Boyalı iki sürüm de müzelerden çalındı ve sonra bulundu.",
+    "museum": "https://commons.wikimedia.org/wiki/File:The_Scream.jpg",
+    "movement": "expressionism",
+    "storySource": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00939",
+    "titles": {
+      "en": "The Scream",
+      "fr": "Le Cri"
+    },
+    "sources": [
+      {
+        "title": "The Scream",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/The_Scream"
+      }
+    ],
+    "notes": {
+      "en": "Munch wrote that during a walk at sunset the clouds turned blood red and he sensed a scream running through nature. The scream therefore belongs to the whole landscape, not only to the figure. He made the image twice in paint and twice in pastel. Both painted versions were stolen from museums and later recovered.",
+      "fr": "Munch a raconté qu’au cours d’une promenade au coucher du soleil, les nuages étaient devenus rouge sang et qu’il avait senti un cri traverser la nature. Le cri vient donc de tout le paysage, pas seulement du personnage. Il existe deux versions peintes et deux au pastel. Les deux versions peintes ont été volées, puis retrouvées."
+    }
+  },
+  {
+    "id": 500008,
+    "title": "Las Meninas",
+    "artist": "Diego Velázquez",
+    "year": "1656",
+    "note": "Ortada beş yaşındaki Prenses Margarita ve nedimeleri var. Velázquez kendini de solda, büyük bir tuvalin başında resmetti. Arkadaki aynada kral ile kraliçe görünüyor; sanki bizim durduğumuz yerdeler. Resmin yüzyıllardır tartışılmasının nedeni de bu: Kimin kime baktığı tam olarak belli değil.",
+    "museum": "https://commons.wikimedia.org/wiki/File:Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg",
+    "movement": "baroque",
+    "storySource": "https://www.museodelprado.es/en/the-collection/art-work/las-meninas/9fdc7800-9ade-48b0-ab8b-edee94ea877f",
+    "titles": {
+      "en": "Las Meninas",
+      "fr": "Les Ménines"
+    },
+    "sources": [
+      {
+        "title": "Las Meninas",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/Las_Meninas"
+      }
+    ],
+    "notes": {
+      "en": "At the centre are the five-year-old Infanta Margarita and her maids of honour. On the left Velázquez painted himself at a large canvas. The mirror at the back shows the king and queen, as if they stood where we stand. That is why the picture is still debated: it is never quite clear who is looking at whom.",
+      "fr": "Au centre se trouvent l’infante Marguerite, âgée de cinq ans, et ses demoiselles d’honneur. À gauche, Velázquez s’est peint devant une grande toile. Le miroir du fond montre le roi et la reine, comme s’ils étaient à notre place. Voilà pourquoi on discute encore du tableau : on ne sait jamais tout à fait qui regarde qui."
+    }
+  },
+  {
+    "id": 500009,
+    "title": "Son Akşam Yemeği",
+    "artist": "Leonardo da Vinci",
+    "year": "1495–1498",
+    "note": "İsa, havarilerinden birinin kendisine ihanet edeceğini az önce söylemiş; masadaki herkes buna kendi hareketiyle karşılık veriyor. Leonardo yavaş çalışıp sık sık düzeltme yapabilmek için alışılmış fresk yöntemini kullanmadı. Bu seçim eseri çok dayanıksız bıraktı. Özgün boyanın bugün pek azı duruyor.",
+    "museum": "https://commons.wikimedia.org/wiki/File:The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg",
+    "movement": "renaissance",
+    "storySource": "https://cenacolovinciano.org/en/",
+    "titles": {
+      "en": "The Last Supper",
+      "fr": "La Cène"
+    },
+    "sources": [
+      {
+        "title": "The Last Supper (Leonardo)",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/The_Last_Supper_(Leonardo)"
+      }
+    ],
+    "notes": {
+      "en": "Jesus has just said that one of the apostles will betray him, and everyone at the table reacts in his own way. Leonardo worked slowly and wanted to keep making changes, so he avoided the usual fresco method. That choice left the work very fragile. Little of the original paint survives.",
+      "fr": "Jésus vient d’annoncer que l’un des apôtres va le trahir, et chacun réagit à sa manière. Léonard travaillait lentement et voulait pouvoir corriger son œuvre ; il n’a donc pas suivi la méthode habituelle de la fresque. Ce choix l’a rendue très fragile. Il reste peu de la peinture d’origine."
+    }
+  },
+  {
+    "id": 500010,
+    "title": "Âdem’in Yaratılışı",
+    "artist": "Michelangelo",
+    "year": "yak. 1511",
+    "note": "Sistine Şapeli’nin tavanındaki bu fresk, Tanrı’nın ilk insan Âdem’e can verdiği anı anlatıyor. Papa II. Julius önce yalnız on iki havari istemişti; Michelangelo daha geniş bir düzen için onu ikna etti. Tavanın tamamı 1508’den 1512’ye kadar yaklaşık dört yıl sürdü.",
+    "museum": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg",
+    "movement": "renaissance",
+    "storySource": "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/volta.html",
+    "titles": {
+      "en": "The Creation of Adam",
+      "fr": "La Création d’Adam"
+    },
+    "sources": [
+      {
+        "title": "The Creation of Adam",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/The_Creation_of_Adam"
+      }
+    ],
+    "notes": {
+      "en": "This fresco on the Sistine Chapel ceiling shows God giving life to Adam, the first man. Pope Julius II had first asked only for the twelve apostles; Michelangelo persuaded him to accept a much larger scheme. The whole ceiling took about four years, from 1508 to 1512.",
+      "fr": "Cette fresque du plafond de la chapelle Sixtine montre Dieu donnant la vie à Adam, le premier homme. Le pape Jules II n’avait d’abord demandé que les douze apôtres ; Michel-Ange l’a convaincu d’accepter un programme bien plus vaste. L’ensemble du plafond a demandé environ quatre ans, de 1508 à 1512."
+    },
+    "years": {
+      "en": "c. 1511",
+      "fr": "v. 1511"
+    }
+  },
+  {
+    "id": 500011,
+    "title": "Halka Yol Gösteren Özgürlük",
+    "artist": "Eugène Delacroix",
+    "year": "1830",
+    "note": "Tablo 1789 Devrimi’ni değil, Kral X. Charles’ı tahttan indiren 1830 Temmuz Devrimi’ni anlatıyor. Bayrağı taşıyan kadın gerçek bir kişi değil, özgürlüğün kendisi. Başındaki Frigya başlığı da özgürlük simgesi. Delacroix o sonbahar kardeşine, ülkesi için dövüşmediyse de onun için resim yapacağını yazmıştı.",
+    "museum": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_Le_28_Juillet._La_Libert%C3%A9_guidant_le_peuple.jpg",
+    "movement": "romanticism",
+    "storySource": "https://www.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces/romanticism-topicality-sensuality",
+    "titles": {
+      "en": "Liberty Leading the People",
+      "fr": "La Liberté guidant le peuple"
+    },
+    "sources": [
+      {
+        "title": "Liberty Leading the People",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/Liberty_Leading_the_People"
+      }
+    ],
+    "notes": {
+      "en": "The painting is not about the Revolution of 1789 but the July Revolution of 1830, which brought down King Charles X. The woman with the flag is not a real person; she is Liberty herself, and her Phrygian cap is a symbol of freedom. That autumn Delacroix wrote to his brother that if he had not fought for his country, he would at least paint for it.",
+      "fr": "Le tableau ne parle pas de la Révolution de 1789, mais de celle de juillet 1830, qui a renversé Charles X. La femme au drapeau n’est pas une personne réelle : c’est la Liberté elle-même, coiffée du bonnet phrygien. Cet automne-là, Delacroix écrivait à son frère que, faute de s’être battu pour la patrie, il peindrait au moins pour elle."
+    }
+  },
+  {
+    "id": 500012,
+    "title": "Sis Denizinin Üzerindeki Gezgin",
+    "artist": "Caspar David Friedrich",
+    "year": "yak. 1818",
+    "note": "Friedrich figürlerini sık sık arkadan gösterirdi; bu tablo o alışkanlığın en ünlü örneği. Yüzünü görmediğimiz için adamın yerine kendimizi koymak kolaylaşıyor. Resim çoğu zaman insanın kendi yaşam yolunu düşünmesi olarak yorumlanır. Asıl ününe 20. yüzyılda, özellikle 1970’lerde kavuştu.",
+    "museum": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg",
+    "movement": "romanticism",
+    "storySource": "https://hamburger-kunsthalle.com/en/news/wanderer-above-sea-fog-caspar-david-friedrich",
+    "titles": {
+      "en": "Wanderer above the Sea of Fog",
+      "fr": "Le Voyageur contemplant une mer de nuages"
+    },
+    "sources": [
+      {
+        "title": "Wanderer Above the Sea of Fog",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/Wanderer_Above_the_Sea_of_Fog"
+      }
+    ],
+    "notes": {
+      "en": "Friedrich often showed his figures from behind, and this is the most famous example. Because we cannot see the man’s face, it is easy to put ourselves in his place. The picture is often read as a person reflecting on the path of life. Its real fame came in the 20th century, especially in the 1970s.",
+      "fr": "Friedrich montrait souvent ses personnages de dos ; en voici l’exemple le plus célèbre. Comme on ne voit pas le visage de l’homme, il est facile de se mettre à sa place. On y lit souvent une méditation sur le chemin de la vie. La vraie célébrité du tableau date du XXe siècle, surtout des années 1970."
+    },
+    "years": {
+      "en": "c. 1818",
+      "fr": "v. 1818"
+    }
+  },
+  {
+    "id": 500013,
+    "title": "İzlenim, Gün Doğumu",
+    "artist": "Claude Monet",
+    "year": "1872",
+    "note": "Monet, çocukluğunun geçtiği Le Havre limanını sabah sisinde gösteriyor. Sergi kataloğu için ad sorulunca “İzlenim” demesi, bütün bir akıma adını verdi: İzlenimcilik. Gökbilimciler güneşin yerine ve gelgit kayıtlarına bakıp sahneyi 13 Kasım 1872 sabahına, yaklaşık 07.35’e tarihlediler.",
+    "museum": "https://commons.wikimedia.org/wiki/File:Claude_Monet%2C_Impression%2C_soleil_levant.jpg",
+    "movement": "impressionism",
+    "storySource": "https://www.marmottan.fr/notice/4014/",
+    "titles": {
+      "en": "Impression, Sunrise",
+      "fr": "Impression, soleil levant"
+    },
+    "sources": [
+      {
+        "title": "Impression, Sunrise",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/Impression,_Sunrise"
+      }
+    ],
+    "notes": {
+      "en": "Monet shows the harbour of Le Havre, where he grew up, in the morning mist. Asked for a title for the exhibition catalogue, he suggested “Impression”, and a whole movement took its name from it. Using the sun’s position and tide records, astronomers dated the scene to about 7:35 a.m. on 13 November 1872.",
+      "fr": "Monet montre dans la brume du matin le port du Havre, où il a grandi. Quand on lui a demandé un titre pour le catalogue, il a proposé « Impression », et tout un mouvement en a tiré son nom. D’après la position du soleil et les marées, des astronomes ont daté la scène du 13 novembre 1872, vers 7 h 35."
+    }
+  },
+  {
+    "id": 500014,
+    "title": "Grande Jatte Adası’nda Bir Pazar",
+    "artist": "Georges Seurat",
+    "year": "1884–1886",
+    "note": "Seurat boyaları karıştırmak yerine küçük noktalar hâlinde yan yana koydu; renkler ancak uzaktan bakınca gözümüzde birleşiyor. Bu yönteme sonradan noktacılık (puantilizm) dendi. İki metreye üç metrelik tuval 1884’ten 1886’ya kadar sürdü. Resimdeki ada o yıllarda kentin gürültüsünden uzak bir dinlenme yeriydi.",
+    "museum": "https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_Un_dimanche_apr%C3%A8s-midi_%C3%A0_l%27%C3%AEle_de_la_Grande_Jatte.jpg",
+    "movement": "neoimpressionism",
+    "storySource": "https://www.artic.edu/artworks/27992/a-sunday-on-la-grande-jatte-1884",
+    "titles": {
+      "en": "A Sunday on La Grande Jatte",
+      "fr": "Un dimanche après-midi à l’Île de la Grande Jatte"
+    },
+    "sources": [
+      {
+        "title": "A Sunday Afternoon on the Island of La Grande Jatte",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/A_Sunday_Afternoon_on_the_Island_of_La_Grande_Jatte"
+      }
+    ],
+    "notes": {
+      "en": "Instead of mixing his colours, Seurat placed them side by side as tiny dots that blend only in the viewer’s eye. The method became known as pointillism. The canvas, about two metres by three, occupied him from 1884 to 1886. At that time the island was a quiet retreat away from the city.",
+      "fr": "Au lieu de mélanger ses couleurs, Seurat les a posées côte à côte en petits points, qui ne se fondent que dans l’œil du spectateur. On a appelé cette méthode le pointillisme. La toile, d’environ deux mètres sur trois, l’a occupé de 1884 à 1886. L’île était alors un lieu de repos à l’écart de la ville."
+    }
+  },
+  {
+    "id": 500018,
+    "title": "Savaş Gemisi Temeraire",
+    "artist": "J. M. W. Turner",
+    "year": "1839",
+    "note": "Temeraire, 1805’teki Trafalgar Savaşı’na katılan ünlü bir savaş gemisiydi. Turner onu 1838’de, sökülmek üzere bir buharlı römorkörle çekilirken gösteriyor. Direkteki beyaz bayrak geminin satıldığını anlatıyor. Yelken çağı kapanıyor, buhar çağı başlıyor. İngilizler 2005’teki bir oylamada bu tabloyu ülkenin en sevilen resmi seçti.",
+    "museum": "https://commons.wikimedia.org/wiki/File:The_Fighting_Temeraire%2C_JMW_Turner%2C_National_Gallery.jpg",
+    "movement": "romanticism",
+    "storySource": "https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-the-fighting-temeraire",
+    "titles": {
+      "en": "The Fighting Temeraire",
+      "fr": "Le Dernier Voyage du Téméraire"
+    },
+    "sources": [
+      {
+        "title": "The Fighting Temeraire",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/The_Fighting_Temeraire"
+      }
+    ],
+    "notes": {
+      "en": "The Temeraire was a celebrated warship that had fought at Trafalgar in 1805. Turner shows her in 1838, towed by a steam tug to be broken up. The white flag tells us she has been sold. The age of sail is ending and the age of steam is beginning. In a 2005 poll the British voted this the nation’s favourite painting.",
+      "fr": "Le Temeraire était un célèbre navire de guerre qui avait combattu à Trafalgar en 1805. Turner le montre en 1838, tiré par un remorqueur à vapeur vers la démolition. Le drapeau blanc indique qu’il a été vendu. L’âge de la voile s’achève, celui de la vapeur commence. En 2005, les Britanniques l’ont élu tableau préféré du pays."
+    }
+  },
+  {
+    "id": 500021,
+    "title": "Medusa’nın Salı",
+    "artist": "Théodore Géricault",
+    "year": "1818–1819",
+    "note": "Fransız donanmasının Méduse gemisi 1816’da bugünkü Moritanya açıklarında karaya oturdu. En az 150 kişi aceleyle yapılan bir sala bindi; on üç gün sonra yalnız on beşi sağdı. Géricault hayatta kalanlarla konuştu, salın maketini yaptırdı ve hastanelerle morglarda çalıştı. Tablo 1819’da hem hayranlık hem öfke uyandırdı.",
+    "museum": "https://commons.wikimedia.org/wiki/File:Th%C3%A9odore_G%C3%A9ricault_-_Le_Radeau_de_la_M%C3%A9duse.jpg",
+    "movement": "romanticism",
+    "storySource": "https://www.louvre.fr/en/explore/visitor-trails/the-louvre-s-masterpieces/romanticism-topicality-sensuality",
+    "titles": {
+      "en": "The Raft of the Medusa",
+      "fr": "Le Radeau de la Méduse"
+    },
+    "sources": [
+      {
+        "title": "The Raft of the Medusa",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/The_Raft_of_the_Medusa"
+      }
+    ],
+    "notes": {
+      "en": "In 1816 the French naval ship Méduse ran aground off what is now Mauritania. At least 150 people boarded a hastily built raft; thirteen days later only fifteen were alive. Géricault spoke to survivors, had a model of the raft made, and studied in hospitals and morgues. In 1819 the painting stirred both admiration and anger.",
+      "fr": "En 1816, la Méduse, navire de la marine française, s’est échouée au large de l’actuelle Mauritanie. Au moins 150 personnes sont montées sur un radeau construit à la hâte ; treize jours plus tard, quinze seulement vivaient encore. Géricault a interrogé des survivants, fait faire une maquette du radeau et étudié dans des hôpitaux et des morgues. En 1819, l’œuvre a suscité admiration et colère."
+    }
+  },
+  {
+    "id": 500026,
+    "title": "Ophelia",
+    "artist": "John Everett Millais",
+    "year": "1851–1852",
+    "note": "Shakespeare’in Hamlet oyununda Ophelia aklını yitirir ve derede boğulur. Bu olay sahnede gösterilmez, yalnız kraliçenin ağzından anlatılır. Millais arka planı İngiltere’nin Surrey bölgesindeki Hogsmill Nehri kıyısında çalıştı. Modeli Elizabeth Siddal’dı. Bitkilerin bu kadar ayrıntılı olması tablonun ününün büyük parçası.",
+    "museum": "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg",
+    "movement": "preraphaelite",
+    "storySource": "https://www.tate.org.uk/art/artworks/millais-ophelia-n01506",
+    "titles": {
+      "en": "Ophelia",
+      "fr": "Ophélie"
+    },
+    "sources": [
+      {
+        "title": "Ophelia (Millais)",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/Ophelia_(Millais)"
+      }
+    ],
+    "notes": {
+      "en": "In Shakespeare’s Hamlet, Ophelia loses her mind and drowns in a brook. The event is not shown on stage; we only hear the queen describe it. Millais painted the setting beside the Hogsmill River in Surrey, England. His model was Elizabeth Siddal. The precise detail of the plants is a large part of the picture’s fame.",
+      "fr": "Dans Hamlet, de Shakespeare, Ophélie perd la raison et se noie dans un ruisseau. La scène n’est pas jouée : seule la reine la raconte. Millais a peint le décor au bord de la rivière Hogsmill, dans le Surrey, en Angleterre. Son modèle était Elizabeth Siddal. La précision des plantes compte beaucoup dans la renommée du tableau."
+    }
+  },
+  {
+    "id": 436535,
+    "title": "Selvili Buğday Tarlası",
+    "artist": "Vincent van Gogh",
+    "year": "1889",
+    "note": "Van Gogh, Saint-Rémy’deki hastanede geçirdiği yıl boyunca çevredeki selvileri ve zeytinlikleri resmetti. Bu tabloyu Temmuz 1889’da kardeşi Theo’ya anlattı ve o yazın en iyi işlerinden saydı. Aynı düzeni sonradan bir çizimde ve iki yağlıboyada yeniden kullandı.",
+    "museum": "https://www.metmuseum.org/art/collection/search/436535",
+    "movement": "postimpressionism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/436535",
+    "titles": {
+      "en": "Wheat Field with Cypresses",
+      "fr": "Champ de blé avec cyprès"
+    },
+    "sources": [
+      {
+        "title": "Wheat Field with Cypresses",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/436535"
+      }
+    ],
+    "notes": {
+      "en": "During his year at the asylum in Saint-Rémy, Van Gogh painted the cypresses and olive groves around it. He described this canvas to his brother Theo in July 1889 and counted it among his best work of that summer. He later used the same composition again in one drawing and two oil paintings.",
+      "fr": "Pendant son année à l’asile de Saint-Rémy, Van Gogh a peint les cyprès et les oliviers des environs. En juillet 1889, il a décrit cette toile à son frère Théo ; il la comptait parmi ses meilleures de l’été. Il en a ensuite repris la composition dans un dessin et deux peintures à l’huile."
+    }
+  },
+  {
+    "id": 459112,
+    "title": "Piyanoda İki Genç Kız",
+    "artist": "Auguste Renoir",
+    "year": "1892",
+    "note": "Fransız devleti 1890’ların başında Renoir’dan, yaşayan sanatçılara ayrılan Lüksemburg Müzesi için bir tablo istedi. Renoir piyano başındaki iki kızı seçti ve çok titiz davrandı: Aynı sahneyi defalarca yaptı. Bu tablo o sürümlerden biri; devletin aldığı sürüm bugün Orsay Müzesi’nde.",
+    "museum": "https://www.metmuseum.org/art/collection/search/459112",
+    "movement": "impressionism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/459112",
+    "titles": {
+      "en": "Two Young Girls at the Piano",
+      "fr": "Jeunes filles au piano"
+    },
+    "sources": [
+      {
+        "title": "Two Young Girls at the Piano",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/459112"
+      },
+      {
+        "title": "Girls at the Piano",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/Girls_at_the_Piano"
+      }
+    ],
+    "notes": {
+      "en": "In the early 1890s the French state asked Renoir for a painting for the Musée du Luxembourg, which was devoted to living artists. He chose two girls at a piano and took great care, painting the scene again and again. This is one of those versions; the one the state acquired is now in the Musée d’Orsay.",
+      "fr": "Au début des années 1890, l’État français a demandé à Renoir un tableau pour le musée du Luxembourg, consacré aux artistes vivants. Il a choisi deux jeunes filles au piano et a repris la scène plusieurs fois, avec grand soin. Voici l’une de ces versions ; celle de l’État se trouve aujourd’hui au musée d’Orsay."
+    }
+  },
+  {
+    "id": 435809,
+    "title": "Hasatçılar",
+    "artist": "Pieter Bruegel the Elder",
+    "year": "1565",
+    "museum": "https://www.metmuseum.org/art/collection/search/435809",
+    "note": "Yaz sonu: Kimi buğday biçiyor, kimi armut ağacının gölgesinde yemek yiyor. Tablo, Anversli tüccar Niclaes Jongelinck için yapılan ve yılın farklı zamanlarını anlatan bir diziden; bu diziden beş resim günümüze ulaştı. Bruegel manzarayı dinî bir hikâyeye bağlamadan, günlük hayatın kendisi olarak gösterdi.",
+    "movement": "renaissance",
+    "storySource": "https://www.metmuseum.org/art/collection/search/435809",
+    "titles": {
+      "en": "The Harvesters",
+      "fr": "Les Moissonneurs"
+    },
+    "sources": [
+      {
+        "title": "The Harvesters",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/435809"
+      },
+      {
+        "title": "The Harvesters (painting)",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/The_Harvesters_(painting)"
+      }
+    ],
+    "notes": {
+      "en": "Late summer: some people cut wheat while others eat in the shade of a pear tree. The painting belongs to a series on the times of the year, made for the Antwerp merchant Niclaes Jongelinck; five of its pictures survive. Bruegel presented the landscape as everyday life, without tying it to a religious story.",
+      "fr": "Fin de l’été : les uns coupent le blé, les autres mangent à l’ombre d’un poirier. Le tableau appartient à une série sur les moments de l’année, faite pour le marchand anversois Niclaes Jongelinck ; cinq de ses tableaux subsistent. Bruegel y montre la vie de tous les jours, sans la rattacher à un récit religieux."
+    }
+  },
+  {
+    "id": 436446,
+    "title": "İki Tahitili Kadın",
+    "artist": "Paul Gauguin",
+    "year": "1899",
+    "note": "Gauguin burada gördüğünü değil, hayal ettiği Tahiti’yi resmetti. Kadınların duruşu klasik Avrupa heykellerini andırıyor; ada da bir cennet bahçesine dönüşüyor. Müze bu sahnenin bir erkek ressamın bakışıyla kurulduğunu özellikle belirtiyor. Aynı iki figür, sanatçının başka büyük tablolarında da var.",
+    "museum": "https://www.metmuseum.org/art/collection/search/436446",
+    "movement": "postimpressionism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/436446",
+    "titles": {
+      "en": "Two Tahitian Women",
+      "fr": "Deux Tahitiennes"
+    },
+    "sources": [
+      {
+        "title": "Two Tahitian Women",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/436446"
+      }
+    ],
+    "notes": {
+      "en": "Gauguin painted the Tahiti he imagined rather than the one he saw. The women’s poses recall classical European sculpture, and the island becomes a garden of paradise. The museum stresses that the scene is shaped by a male painter’s gaze. The same two figures appear in other large paintings by the artist.",
+      "fr": "Gauguin a peint le Tahiti qu’il imaginait plutôt que celui qu’il voyait. La pose des femmes rappelle la sculpture classique européenne, et l’île devient un jardin de paradis. Le musée souligne que la scène est construite par le regard d’un peintre homme. Les deux mêmes figures reviennent dans d’autres grands tableaux de l’artiste."
+    }
+  },
+  {
+    "id": 436575,
+    "title": "Toledo Manzarası",
+    "artist": "El Greco (Domenikos Theotokopoulos)",
+    "year": "yak. 1599–1600",
+    "museum": "https://www.metmuseum.org/art/collection/search/436575",
+    "note": "El Greco’dan günümüze yalnız iki manzara kaldı; bu onlardan biri. Kenti olduğu gibi çizmedi: Bu açıdan görünmemesi gereken katedrali, saray olan Alcázar’ın yanına yerleştirdi. Amacı Toledo’nun görünüşünden çok ruhunu vermekti. Tablo, sanatçı öldüğünde hâlâ atölyesindeydi.",
+    "movement": "mannerism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/436575",
+    "titles": {
+      "en": "View of Toledo",
+      "fr": "Vue de Tolède"
+    },
+    "sources": [
+      {
+        "title": "View of Toledo",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/436575"
+      },
+      {
+        "title": "View of Toledo",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/View_of_Toledo"
+      }
+    ],
+    "notes": {
+      "en": "Only two landscapes by El Greco survive, and this is one of them. He did not copy the city as it stood: he placed the cathedral, which should not be visible from here, beside the Alcázar palace. He wanted Toledo’s spirit more than its appearance. The painting was still in his studio when he died.",
+      "fr": "Il ne reste que deux paysages du Greco, dont celui-ci. Il n’a pas copié la ville telle quelle : la cathédrale, qui ne devrait pas être visible d’ici, se retrouve à côté du palais de l’Alcázar. Il cherchait l’esprit de Tolède plus que son apparence. À sa mort, le tableau était encore dans son atelier."
+    },
+    "years": {
+      "en": "c. 1599–1600",
+      "fr": "v. 1599–1600"
+    }
+  },
+  {
+    "id": 437159,
+    "title": "Örgü Ören Genç Kadın",
+    "artist": "Berthe Morisot",
+    "year": "yak. 1883",
+    "note": "Morisot yüzün ayrıntılarını neredeyse hiç çizmedi. Birkaç fırça iziyle modaya uygun giyimli bir kadını, çakıl yollu ve güllü bir bahçede örgü örerken gösterdi. Resmi büyük olasılıkla yazlarını geçirdiği Bougival’de yaptı. Model, kızının dadısı olabilir.",
+    "museum": "https://www.metmuseum.org/art/collection/search/437159",
+    "movement": "impressionism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/437159",
+    "titles": {
+      "en": "Young Woman Knitting",
+      "fr": "Jeune Femme tricotant"
+    },
+    "sources": [
+      {
+        "title": "Young Woman Knitting",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/437159"
+      }
+    ],
+    "notes": {
+      "en": "Morisot barely described the features of the face. With a few strokes she shows a fashionably dressed woman knitting in a garden with roses and a gravel path. She probably painted it in Bougival, where she spent her summers. The model may have been her daughter’s nanny.",
+      "fr": "Morisot a à peine décrit les traits du visage. En quelques touches, elle montre une femme habillée à la mode qui tricote dans un jardin, avec des roses et une allée de gravier. Elle l’a sans doute peinte à Bougival, où elle passait ses étés. Le modèle était peut-être la nourrice de sa fille."
+    },
+    "years": {
+      "en": "c. 1883",
+      "fr": "v. 1883"
+    }
+  },
+  {
+    "id": 36491,
+    "title": "Kanagawa Açıklarında Büyük Dalga",
+    "artist": "Katsushika Hokusai",
+    "year": "yak. 1830–32",
+    "note": "Üç kayık dev dalganın altında ilerlerken Fuji Dağı arkada küçücük kalıyor. Bu ağaç baskı, Hokusai’nin “Fuji Dağı’nın Otuz Altı Görünümü” dizisinin ilk resmi. Japon baskı geleneğini Avrupa’dan gelen perspektifle ve o dönem yeni olan Prusya mavisiyle birleştirdi. Bugüne yaklaşık yüz baskısının kaldığı düşünülüyor.",
+    "museum": "https://www.metmuseum.org/art/collection/search/36491",
+    "movement": "japanese",
+    "storySource": "https://www.metmuseum.org/art/collection/search/36491",
+    "titles": {
+      "en": "Under the Wave off Kanagawa (The Great Wave)",
+      "fr": "Sous la vague au large de Kanagawa (La Grande Vague)"
+    },
+    "sources": [
+      {
+        "title": "The Great Wave off Kanagawa",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa"
+      }
+    ],
+    "notes": {
+      "en": "Three boats struggle beneath a huge wave while Mount Fuji looks tiny behind them. This woodblock print is the first in Hokusai’s “Thirty-Six Views of Mount Fuji”. It joins Japanese printmaking with European perspective and with Prussian blue, a new colour at the time. About a hundred impressions are thought to survive.",
+      "fr": "Trois barques luttent sous une vague immense, tandis que le mont Fuji paraît minuscule au loin. Cette estampe est la première des « Trente-six vues du mont Fuji » de Hokusai. Elle associe la gravure japonaise à la perspective européenne et au bleu de Prusse, alors nouveau. Une centaine d’exemplaires existeraient encore."
+    },
+    "years": {
+      "en": "c. 1830–32",
+      "fr": "v. 1830–32"
+    }
+  },
+  {
+    "id": 437680,
+    "title": "Villeneuve-la-Garenne Köprüsü",
+    "artist": "Alfred Sisley",
+    "year": "1872",
+    "note": "Demir ve taştan yapılan bu asma köprü 1844’te Villeneuve-la-Garenne köyünü Paris’in Saint-Denis banliyösüne bağladı. Sisley onu yakından ve keskin bir açıyla gösterdi. Nehirde ve kıyıda tatil yapanlar var. Suyun üstündeki düz, parlak fırça izleri güneşin anlık yansımasını veriyor.",
+    "museum": "https://www.metmuseum.org/art/collection/search/437680",
+    "movement": "impressionism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/437680",
+    "titles": {
+      "en": "The Bridge at Villeneuve-la-Garenne",
+      "fr": "Le Pont de Villeneuve-la-Garenne"
+    },
+    "sources": [
+      {
+        "title": "The Bridge at Villeneuve-la-Garenne",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/437680"
+      },
+      {
+        "title": "The Bridge at Villeneuve-la-Garenne",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/The_Bridge_at_Villeneuve-la-Garenne"
+      }
+    ],
+    "notes": {
+      "en": "This suspension bridge of iron and stone was built in 1844 to link the village of Villeneuve-la-Garenne with Saint-Denis, a suburb of Paris. Sisley shows it from close up, at a sharp angle. People on holiday fill the river and its bank. Flat, bright strokes catch the passing sunlight on the water.",
+      "fr": "Ce pont suspendu de fonte et de pierre, construit en 1844, reliait le village de Villeneuve-la-Garenne à Saint-Denis, en banlieue parisienne. Sisley le montre de près, sous un angle marqué. Des promeneurs profitent du fleuve et de la rive. Des touches plates et vives rendent les reflets passagers du soleil sur l’eau."
+    }
+  },
+  {
+    "id": 435872,
+    "title": "L’Estaque’tan Marsilya Körfezi",
+    "artist": "Paul Cézanne",
+    "year": "yak. 1885",
+    "museum": "https://www.metmuseum.org/art/collection/search/435872",
+    "note": "Cézanne, balıkçı köyü L’Estaque’ı dostu Pissarro’ya anlatırken bir oyun kâğıdına benzetmişti: mavi denizin üstünde kırmızı çatılar. On yıl içinde buranın yirmi kadar resmini yaptı. Karşı kıyıda Marsilya var. İskelenin sağındaki tepede Notre-Dame de la Garde kilisesinin kuleleri seçiliyor.",
+    "movement": "postimpressionism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/435872",
+    "titles": {
+      "en": "The Gulf of Marseille Seen from L’Estaque",
+      "fr": "Le Golfe de Marseille vu de L’Estaque"
+    },
+    "sources": [
+      {
+        "title": "The Gulf of Marseille Seen from L'Estaque",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/435872"
+      }
+    ],
+    "notes": {
+      "en": "Cézanne told his friend Pissarro that the fishing village of L’Estaque was like a playing card, with red roofs against a blue sea. Over ten years he painted some twenty views of it. Marseille lies on the far shore. On the hill to the right of the jetty you can make out the towers of Notre-Dame de la Garde.",
+      "fr": "Cézanne comparait le village de pêcheurs de L’Estaque à une carte à jouer : des toits rouges sur une mer bleue. En dix ans, il en a peint une vingtaine de vues. Marseille se trouve sur l’autre rive. Sur la colline, à droite de la jetée, on distingue les tours de Notre-Dame de la Garde."
+    },
+    "years": {
+      "en": "c. 1885",
+      "fr": "v. 1885"
+    }
+  },
+  {
+    "id": 436819,
+    "title": "Mäda Primavesi",
+    "artist": "Gustav Klimt",
+    "year": "1912–13",
+    "note": "Mäda, Klimt’in çevresindeki tasarım atölyesi Wiener Werkstätte’yi destekleyen banker Otto Primavesi’nin kızıydı. Poz verdiğinde dokuz yaşındaydı. Klimt birçok duruş denedikten sonra bunu seçti: ayakta, bacakları açık, doğrudan bize bakıyor. Bu duruş çocuğun canlılığını öne çıkarıyor.",
+    "museum": "https://www.metmuseum.org/art/collection/search/436819",
+    "movement": "artNouveau",
+    "storySource": "https://www.metmuseum.org/art/collection/search/436819",
+    "titles": {
+      "en": "Mäda Primavesi",
+      "fr": "Mäda Primavesi"
+    },
+    "sources": [
+      {
+        "title": "Mäda Primavesi (1903–2000)",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/436819"
+      }
+    ],
+    "notes": {
+      "en": "Mäda was the daughter of the banker Otto Primavesi, a supporter of the Wiener Werkstätte design workshop in Klimt’s circle. She was nine years old when she posed. Klimt tried many positions before choosing this one: standing, legs apart, looking straight at us. It brings out the child’s energy.",
+      "fr": "Mäda était la fille du banquier Otto Primavesi, soutien de la Wiener Werkstätte, un atelier d’arts appliqués proche de Klimt. Elle avait neuf ans quand elle a posé. Klimt a essayé de nombreuses attitudes avant celle-ci : debout, jambes écartées, le regard droit vers nous. Elle fait ressortir l’énergie de l’enfant."
+    }
+  },
+  {
+    "id": 437881,
+    "title": "Su Testili Genç Kadın",
+    "artist": "Johannes Vermeer",
+    "year": "yak. 1662",
+    "museum": "https://www.metmuseum.org/art/collection/search/437881",
+    "note": "Kadın bir eliyle pencereyi açıyor, öbürüyle su testisini tutuyor. Testi ve leğen o dönemde saflığın simgesiydi. Metalin yanına bak: Mavi kumaş orada koyu mavi yansıyor. Bu tablo, Amerika Birleşik Devletleri’ne giren ilk Vermeer oldu.",
+    "movement": "baroque",
+    "storySource": "https://www.metmuseum.org/art/collection/search/437881",
+    "titles": {
+      "en": "Young Woman with a Water Pitcher",
+      "fr": "Jeune Femme à l’aiguière"
+    },
+    "sources": [
+      {
+        "title": "Young Woman with a Water Pitcher",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/437881"
+      },
+      {
+        "title": "Woman with a Water Jug",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/Woman_with_a_Water_Jug"
+      }
+    ],
+    "notes": {
+      "en": "With one hand the woman opens a window; with the other she holds a water pitcher. The pitcher and basin were symbols of purity at the time. Look at the side of the metal: the blue cloth is reflected there as dark blue. This was the first Vermeer to enter the United States.",
+      "fr": "D’une main, la femme ouvre la fenêtre ; de l’autre, elle tient une aiguière. L’aiguière et le bassin étaient alors des symboles de pureté. Regardez le métal : l’étoffe bleue s’y reflète en bleu foncé. Ce tableau est le premier Vermeer arrivé aux États-Unis."
+    },
+    "years": {
+      "en": "c. 1662",
+      "fr": "v. 1662"
+    }
+  },
+  {
+    "id": 436545,
+    "title": "Manuel Osorio Manrique de Zuñiga",
+    "artist": "Goya (Francisco de Goya y Lucientes)",
+    "year": "1787–88",
+    "note": "Kırmızı giysili çocuk, Altamira kontunun oğlu. İpinin ucundaki saksağan gagasında ressamın kartvizitini tutuyor; üç kedi de gözünü kuştan ayırmıyor. Kafesteki kuşlar masumiyetin simgesi olabilir. Manuel 1792’de, daha çocukken öldü; tablonun ondan sonra yapılmış olması da mümkün.",
+    "museum": "https://www.metmuseum.org/art/collection/search/436545",
+    "movement": "gallery",
+    "storySource": "https://www.metmuseum.org/art/collection/search/436545",
+    "titles": {
+      "en": "Manuel Osorio Manrique de Zuñiga",
+      "fr": "Manuel Osorio Manrique de Zuñiga"
+    },
+    "sources": [
+      {
+        "title": "Manuel Osorio Manrique de Zuñiga (1784–1792)",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/436545"
+      }
+    ],
+    "notes": {
+      "en": "The boy in red is the son of the Count of Altamira. The magpie on his string holds the painter’s calling card in its beak, while three cats sit nearby, eyes wide. The caged birds may stand for innocence. Manuel died in 1792, still a child, and the portrait may even have been painted after his death.",
+      "fr": "Le garçon en rouge est le fils du comte d’Altamira. La pie qu’il tient par une ficelle porte dans son bec la carte de visite du peintre ; trois chats sont là, les yeux grands ouverts. Les oiseaux en cage évoquent peut-être l’innocence. Manuel est mort enfant, en 1792, et le portrait pourrait même être postérieur à sa mort."
+    }
+  },
+  {
+    "id": 436965,
+    "title": "Monet Ailesi Argenteuil Bahçesinde",
+    "artist": "Édouard Manet",
+    "year": "1874",
+    "note": "1874 yazında Manet ile Monet, Seine’in iki yakasında komşuydu. Manet bahçede Monet’yi, eşi Camille’i ve oğulları Jean’ı resmederken Monet de Manet’yi resmediyordu. Sonra Renoir geldi, boya ve tuval ödünç alıp aynı sahneye oturdu. Bir öğleden sonradan üç ayrı tablo çıktı.",
+    "museum": "https://www.metmuseum.org/art/collection/search/436965",
+    "movement": "impressionism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/436965",
+    "titles": {
+      "en": "The Monet Family in Their Garden at Argenteuil",
+      "fr": "La Famille Monet dans son jardin à Argenteuil"
+    },
+    "sources": [
+      {
+        "title": "The Monet Family in Their Garden at Argenteuil",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/436965"
+      }
+    ],
+    "notes": {
+      "en": "In the summer of 1874 Manet and Monet were neighbours across the Seine. While Manet painted Monet in the garden with his wife Camille and their son Jean, Monet was painting Manet. Then Renoir arrived, borrowed paint and a canvas, and set to work on the same scene. One gathering produced three paintings.",
+      "fr": "Pendant l’été 1874, Manet et Monet étaient voisins, chacun sur une rive de la Seine. Tandis que Manet peignait Monet au jardin avec sa femme Camille et leur fils Jean, Monet peignait Manet. Renoir est alors arrivé, a emprunté des couleurs et une toile, et s’est mis à la même scène. De cette rencontre sont nés trois tableaux."
+    }
+  },
+  {
+    "id": 336228,
+    "title": "Melankoli I",
+    "artist": "Albrecht Dürer",
+    "year": "1514",
+    "note": "Kanatlı figür melankolinin kendisi. Orta Çağ’da melankoli insanı deliliğe yaklaştıran bir huy sayılırdı; Rönesans’ta ise yaratıcı dehayla da ilişkilendirildi. Elindeki pergel ve çevresindeki aletler geometriye ait. Müze bu gravürü Dürer’in ruhsal bir otoportresi olarak yorumluyor.",
+    "museum": "https://www.metmuseum.org/art/collection/search/336228",
+    "movement": "renaissance",
+    "storySource": "https://www.metmuseum.org/art/collection/search/336228",
+    "titles": {
+      "en": "Melencolia I",
+      "fr": "Melencolia I"
+    },
+    "sources": [
+      {
+        "title": "Melencolia I",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/336228"
+      }
+    ],
+    "notes": {
+      "en": "The winged figure is Melancholy herself. In the Middle Ages melancholy was thought to bring people close to madness; in the Renaissance it was also linked to creative genius. The compass in her hand and the tools around her belong to geometry. The museum reads the engraving as a spiritual self-portrait of Dürer.",
+      "fr": "La figure ailée est la Mélancolie elle-même. Au Moyen Âge, on pensait qu’elle menait près de la folie ; à la Renaissance, on la liait aussi au génie créateur. Le compas qu’elle tient et les outils qui l’entourent relèvent de la géométrie. Le musée voit dans cette gravure un autoportrait spirituel de Dürer."
+    }
+  },
+  {
+    "id": 11122,
+    "title": "Körfez Akıntısı",
+    "artist": "Winslow Homer",
+    "year": "1899; 1906’ya kadar yeniden işlendi",
+    "museum": "https://www.metmuseum.org/art/collection/search/11122",
+    "note": "Direği ve dümeni kırılmış teknede tek bir adam var. Çevresinde köpekbalıkları, uzakta bir su hortumu görünüyor. Güvertedeki şeker kamışı, resmi Karayipler’e ve köle ticaretinin tarihine bağlıyor. Homer bu konu üzerinde on yıldan uzun süre çalıştı ve tabloyu sergiledikten sonra da değiştirdi.",
+    "movement": "gallery",
+    "storySource": "https://www.metmuseum.org/art/collection/search/11122",
+    "titles": {
+      "en": "The Gulf Stream",
+      "fr": "Le Gulf Stream"
+    },
+    "sources": [
+      {
+        "title": "The Gulf Stream",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/11122"
+      },
+      {
+        "title": "The Gulf Stream (painting)",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/The_Gulf_Stream_(painting)"
+      }
+    ],
+    "notes": {
+      "en": "A man is alone in a boat that has lost its mast and rudder. Sharks circle him, and a waterspout rises in the distance. The sugarcane on deck ties the picture to the Caribbean and to the history of the slave trade. Homer explored the subject for more than ten years and reworked the canvas after exhibiting it.",
+      "fr": "Un homme est seul dans une barque qui a perdu son mât et son gouvernail. Des requins l’entourent et une trombe se dresse au loin. La canne à sucre posée sur le pont relie l’image aux Caraïbes et à l’histoire de la traite des esclaves. Homer a exploré ce sujet pendant plus de dix ans et a retouché la toile après l’avoir exposée."
+    },
+    "years": {
+      "en": "1899; reworked by 1906",
+      "fr": "1899 ; repris jusqu’en 1906"
+    }
+  },
+  {
+    "id": 55433,
+    "title": "Shin-Ōhashi Köprüsü’nde Ani Sağanak",
+    "artist": "Utagawa Hiroshige",
+    "year": "1857",
+    "note": "Edo’da, yani bugünkü Tokyo’da, bir yaz akşamı bastıran sağanak. İnsanlar Sumida Nehri üzerindeki köprüde koşuyor; yağmur ince siyah çizgilerle iniyor. Baskı, Hiroşige’nin “Edo’nun Yüz Ünlü Görünümü” dizisinden. Van Gogh sonradan bu baskının yağlıboya bir kopyasını yaptı.",
+    "museum": "https://www.metmuseum.org/art/collection/search/55433",
+    "movement": "japanese",
+    "storySource": "https://www.metmuseum.org/art/collection/search/55433",
+    "titles": {
+      "en": "Sudden Shower over Shin-Ōhashi Bridge",
+      "fr": "Averse soudaine sur le pont Shin-Ōhashi"
+    },
+    "sources": [
+      {
+        "title": "Sudden Shower over Shin-Ōhashi Bridge and Atake",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/Sudden_Shower_over_Shin-%C5%8Chashi_Bridge_and_Atake"
+      }
+    ],
+    "notes": {
+      "en": "A sudden downpour on a summer evening in Edo, today’s Tokyo. People hurry across a bridge over the Sumida River while the rain falls in fine dark lines. The print comes from Hiroshige’s series “One Hundred Famous Views of Edo”. Van Gogh later made a copy of it in oil.",
+      "fr": "Une averse soudaine, un soir d’été à Edo, l’actuelle Tokyo. Les passants se pressent sur un pont de la Sumida et la pluie tombe en fines lignes sombres. L’estampe fait partie de la série des « Cent vues célèbres d’Edo » de Hiroshige. Van Gogh en a plus tard peint une copie à l’huile."
+    }
+  },
+  {
+    "id": 36521,
+    "title": "Shōno’da Ani Sağanak",
+    "artist": "Utagawa Hiroshige",
+    "year": "1834–35",
+    "museum": "https://www.metmuseum.org/art/collection/search/36521",
+    "note": "Baskı, Tokyo ile Kyoto’yu bağlayan Tōkaidō yolunun durakları üzerine yapılan ünlü bir diziden. Tahtırevan taşıyanlar ve köylüler sağanaktan kaçıyor. Shōno’da böyle bir yer yoktu; Hiroşige sahneyi büyük olasılıkla uydurdu. Sağ alttaki şemsiyede yayıncının ve dizinin adı yazıyor.",
+    "movement": "japanese",
+    "storySource": "https://www.metmuseum.org/art/collection/search/36521",
+    "titles": {
+      "en": "Sudden Shower at Shōno",
+      "fr": "Averse soudaine à Shōno"
+    },
+    "sources": [
+      {
+        "title": "Sudden Shower at Shōno, from the series Fifty-three Stations of the Tōkaidō",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/36521"
+      }
+    ],
+    "notes": {
+      "en": "The print belongs to a famous series on the stations of the Tōkaidō, the road between Tokyo and Kyoto. Palanquin bearers and villagers run from the storm. No such place existed at Shōno, so Hiroshige probably invented the view. The umbrella at lower right carries the names of the publisher and of the series.",
+      "fr": "L’estampe appartient à une série célèbre sur les étapes du Tōkaidō, la route reliant Tokyo à Kyoto. Des porteurs de palanquin et des villageois fuient l’orage. Aucun lieu de Shōno ne ressemblait à celui-ci : Hiroshige l’a sans doute imaginé. Le parapluie en bas à droite porte le nom de l’éditeur et celui de la série."
+    }
+  },
+  {
+    "id": 437827,
+    "title": "Venüs ve Lavta Çalan Adam",
+    "artist": "Titian",
+    "year": "yak. 1565–70",
+    "note": "Aşk tanrıçası Venüs müziğine ara vermiş, Eros başına çiçekten bir taç koyuyor. Lavta çalan genç ona hayranlıkla bakıyor. Lavta o dönemde aşk şarkılarının çalgısıydı. Tiziano bu konuyu birkaç kez işledi. Bu tuval yarım kaldı; tamamen bitirdiği bölüm arkadaki manzara.",
+    "museum": "https://www.metmuseum.org/art/collection/search/437827",
+    "movement": "renaissance",
+    "storySource": "https://www.metmuseum.org/art/collection/search/437827",
+    "titles": {
+      "en": "Venus and the Lute Player",
+      "fr": "Vénus et le joueur de luth"
+    },
+    "sources": [
+      {
+        "title": "Venus and the Lute Player",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/437827"
+      }
+    ],
+    "notes": {
+      "en": "Venus, goddess of love, has paused her music while Cupid crowns her with flowers. A young man playing the lute gazes at her in admiration; the lute was the instrument of love songs. Titian returned to this subject several times. This canvas was left unfinished, and only the landscape behind is complete.",
+      "fr": "Vénus, déesse de l’amour, a interrompu sa musique ; Cupidon la couronne de fleurs. Un jeune homme jouant du luth, l’instrument des chansons d’amour, la contemple avec admiration. Titien a traité ce sujet plusieurs fois. Cette toile est restée inachevée ; seul le paysage du fond est entièrement peint."
+    },
+    "years": {
+      "en": "c. 1565–70",
+      "fr": "v. 1565–70"
+    }
+  },
+  {
+    "id": 438417,
+    "title": "Ayı Seyreden İki Adam",
+    "artist": "Caspar David Friedrich",
+    "year": "yak. 1825–30",
+    "note": "Sağdaki adam Friedrich’in kendisi, soldaki genç meslektaşı August Heinrich. Sonbahar sonunda, akşam yürüyüşünde durup ayı seyrediyorlar. Sanatçı bu sahneyi üç kez resmetti; bu sonuncusu. Ay, o yılların Alman şairlerini, düşünürlerini ve müzisyenlerini de büyülüyordu.",
+    "museum": "https://www.metmuseum.org/art/collection/search/438417",
+    "movement": "romanticism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/438417",
+    "titles": {
+      "en": "Two Men Contemplating the Moon",
+      "fr": "Deux Hommes contemplant la lune"
+    },
+    "sources": [
+      {
+        "title": "Two Men Contemplating the Moon",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/438417"
+      }
+    ],
+    "notes": {
+      "en": "The man on the right is Friedrich himself, and on the left is his young colleague August Heinrich. On an evening walk in late autumn they have stopped to look at the moon. Friedrich painted the scene three times, and this is the third. The moon fascinated the poets, thinkers and musicians of his day as well.",
+      "fr": "L’homme de droite est Friedrich lui-même ; à gauche se tient son jeune collègue August Heinrich. Lors d’une promenade, un soir de fin d’automne, ils se sont arrêtés pour regarder la lune. Friedrich a peint la scène trois fois ; voici la troisième. La lune fascinait aussi les poètes, les penseurs et les musiciens de son temps."
+    },
+    "years": {
+      "en": "c. 1825–30",
+      "fr": "v. 1825–30"
+    }
+  },
+  {
+    "id": 438817,
+    "title": "Dans Dersi",
+    "artist": "Edgar Degas",
+    "year": "1874",
+    "note": "Öğretmen Jules Perrot, döneminin en ünlü bale ustalarındandı. Bir dansçı sınav veriyor, diğerleri anneleriyle sırasını bekliyor. Sahne hayalî: Gösterilen eski Paris Operası, resimden bir yıl önce yanmıştı. Duvardaki Guillaume Tell afişi, tabloyu sipariş eden şarkıcı Jean-Baptiste Faure’a bir selam.",
+    "museum": "https://www.metmuseum.org/art/collection/search/438817",
+    "movement": "impressionism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/438817",
+    "titles": {
+      "en": "The Dance Class",
+      "fr": "La Classe de danse"
+    },
+    "sources": [
+      {
+        "title": "The Dance Class",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/438817"
+      },
+      {
+        "title": "The Dance Class (Degas, Metropolitan Museum of Art)",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/The_Dance_Class_(Degas,_Metropolitan_Museum_of_Art)"
+      }
+    ],
+    "notes": {
+      "en": "The teacher, Jules Perrot, was one of the most famous ballet masters of his time. One dancer performs for her examination while the others wait with their mothers. The scene is imaginary: the old Paris Opera shown here had burned down the year before. The Guillaume Tell poster salutes the singer Jean-Baptiste Faure, who ordered the painting.",
+      "fr": "Le professeur, Jules Perrot, était l’un des maîtres de ballet les plus célèbres de son époque. Une danseuse passe son examen pendant que les autres attendent avec leurs mères. La scène est imaginaire : l’ancien Opéra de Paris avait brûlé l’année précédente. L’affiche de Guillaume Tell salue le chanteur Jean-Baptiste Faure, qui avait commandé le tableau."
+    }
+  },
+  {
+    "id": 10497,
+    "title": "Fırtınadan Sonra Nehir Kıvrımı",
+    "artist": "Thomas Cole",
+    "year": "1836",
+    "museum": "https://www.metmuseum.org/art/collection/search/10497",
+    "note": "Solda fırtınanın altında vahşi orman, sağda güneşin aydınlattığı düzenli tarlalar. Cole ikisini yan yana koyarak el değmemiş doğayla insanın işlediği toprağı karşılaştırdı. Ortadaki kıvrım Connecticut Nehri. Öne dikkatli bak: Ressam şövalesinin başında kendisini de resme koymuş.",
+    "movement": "romanticism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/10497",
+    "titles": {
+      "en": "View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm (The Oxbow)",
+      "fr": "Vue depuis le mont Holyoke après un orage (L’Oxbow)"
+    },
+    "sources": [
+      {
+        "title": "View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm—The Oxbow",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/10497"
+      },
+      {
+        "title": "The Oxbow",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/The_Oxbow"
+      }
+    ],
+    "notes": {
+      "en": "On the left, wild forest under a storm; on the right, orderly fields in sunlight. By setting them side by side, Cole compared untouched nature with land shaped by people. The great loop in the middle is the Connecticut River. Look closely at the foreground: the painter has included himself at his easel.",
+      "fr": "À gauche, la forêt sauvage sous l’orage ; à droite, des champs ordonnés en plein soleil. En les plaçant côte à côte, Cole compare la nature intacte et la terre travaillée par l’homme. La grande boucle au centre est le fleuve Connecticut. Regardez bien le premier plan : le peintre s’y est représenté à son chevalet."
+    }
+  },
+  {
+    "id": 435728,
+    "title": "Aziz Hieronymus’un Son Komünyonu",
+    "artist": "Botticelli (Alessandro di Mariano Filipepi)",
+    "year": "1490’ların başı",
+    "note": "Yaşlı Aziz Hieronymus ölmek üzere. Diğer keşişler onu tutup diz çökmesine yardım ediyor, o da son kez kutsal ekmeği alıyor. Tablo Floransalı yün tüccarı Francesco del Pugliese için yapıldı. Pugliese, sade bir inancı savunan sert vaiz Savonarola’nın izinden gidiyordu; konuyu bu yüzden seçmiş olabilir.",
+    "museum": "https://www.metmuseum.org/art/collection/search/435728",
+    "movement": "renaissance",
+    "storySource": "https://www.metmuseum.org/art/collection/search/435728",
+    "titles": {
+      "en": "The Last Communion of Saint Jerome",
+      "fr": "La Dernière Communion de saint Jérôme"
+    },
+    "sources": [
+      {
+        "title": "The Last Communion of Saint Jerome",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/435728"
+      },
+      {
+        "title": "The Last Communion of Saint Jerome (Botticelli)",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/The_Last_Communion_of_Saint_Jerome_(Botticelli)"
+      }
+    ],
+    "notes": {
+      "en": "The aged Saint Jerome is dying. His fellow monks hold him up and help him kneel as he receives communion for the last time. The picture was made for the Florentine wool merchant Francesco del Pugliese. He followed the stern preacher Savonarola, who called for a simpler faith, and may have chosen the subject for that reason.",
+      "fr": "Le vieux saint Jérôme est mourant. Les moines le soutiennent et l’aident à s’agenouiller pour recevoir la communion une dernière fois. Le tableau a été peint pour Francesco del Pugliese, marchand de laine florentin. Adepte du sévère prédicateur Savonarole, qui prônait une foi plus simple, il a peut-être choisi ce sujet pour cette raison."
+    },
+    "years": {
+      "en": "early 1490s",
+      "fr": "début des années 1490"
+    }
+  },
+  {
+    "id": 437853,
+    "title": "Madonna della Salute Revakından Venedik",
+    "artist": "Joseph Mallord William Turner",
+    "year": "yak. 1835",
+    "museum": "https://www.metmuseum.org/art/collection/search/437853",
+    "note": "Sarayların temelleri yansımalarla suya karışıyor. Turner bu görüntüyü 1819’da yaptığı küçük bir çizime ve 1833’teki ikinci Venedik gezisine dayandırdı. Gördüğünü aynen aktarmadı; manzara gerçekte bu hâliyle yok. Tablo 1835’te Londra’da sergilendiğinde çok beğenildi.",
+    "movement": "romanticism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/437853",
+    "titles": {
+      "en": "Venice, from the Porch of Madonna della Salute",
+      "fr": "Venise vue du porche de la Madonna della Salute"
+    },
+    "sources": [
+      {
+        "title": "Venice, from the Porch of Madonna della Salute",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/437853"
+      },
+      {
+        "title": "Venice, from the Porch of Madonna della Salute",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/Venice,_from_the_Porch_of_Madonna_della_Salute"
+      }
+    ],
+    "notes": {
+      "en": "The foundations of the palaces dissolve into the water through their reflections. Turner relied on a slight drawing from 1819 and on his second visit to Venice in 1833. He did not copy what he saw: the view does not exist in this form. The painting was warmly received when it was shown in London in 1835.",
+      "fr": "Les palais se fondent dans l’eau par leurs reflets. Turner s’est appuyé sur un petit dessin de 1819 et sur son deuxième séjour à Venise, en 1833. Il n’a pas copié ce qu’il voyait : cette vue n’existe pas telle quelle. Le tableau a été très bien accueilli lors de son exposition à Londres, en 1835."
+    },
+    "years": {
+      "en": "c. 1835",
+      "fr": "v. 1835"
+    }
+  },
+  {
+    "id": 437379,
+    "title": "Çiçek Buketi",
+    "artist": "Odilon Redon",
+    "year": "yak. 1900–1905",
+    "note": "Redon gençliğinde biyolojiye merak sarmıştı; en yakın dostlarından biri Bordeaux’daki botanik bahçesinin yöneticisiydi. Buketteki çiçekler hem doğa bilgisinden hem hayalden geliyor, aralarında kelebekler uçuyor. Vazoyu ona seramik sanatçısı Marie Botkin armağan etti; Redon onu başka resimlerinde de kullandı.",
+    "museum": "https://www.metmuseum.org/art/collection/search/437379",
+    "movement": "impressionism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/437379",
+    "titles": {
+      "en": "Bouquet of Flowers",
+      "fr": "Bouquet de fleurs"
+    },
+    "sources": [
+      {
+        "title": "Bouquet of Flowers",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/437379"
+      }
+    ],
+    "notes": {
+      "en": "As a young man Redon was drawn to biology, and a close friend ran the botanical garden in Bordeaux. The flowers here come from both knowledge and imagination, with butterflies fluttering among them. The ceramicist Marie Botkin made the vase and gave it to him; he used it in several other paintings.",
+      "fr": "Jeune homme, Redon se passionnait pour la biologie, et l’un de ses proches dirigeait le jardin botanique de Bordeaux. Les fleurs viennent ici du savoir autant que de l’imagination ; des papillons volent autour d’elles. La céramiste Marie Botkin a fait le vase et le lui a offert ; il l’a repris dans plusieurs tableaux."
+    },
+    "years": {
+      "en": "c. 1900–1905",
+      "fr": "v. 1900–1905"
+    }
+  },
+  {
+    "id": 436524,
+    "title": "Ayçiçekleri",
+    "artist": "Vincent van Gogh",
+    "year": "1887",
+    "note": "Bunlar vazodaki ünlü ayçiçekleri değil, bir yıl öncesinin işi. Van Gogh 1887 yazında Paris’te kesilip bırakılmış ayçiçeklerini dört kez resmetti. Bu tablo Gauguin’in oldu. Gauguin onu Paris’teki yatağının üstüne astı, sonra güney denizlerine yapacağı yolculuğun parası için sattı.",
+    "museum": "https://www.metmuseum.org/art/collection/search/436524",
+    "movement": "postimpressionism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/436524",
+    "titles": {
+      "en": "Sunflowers",
+      "fr": "Tournesols"
+    },
+    "sources": [
+      {
+        "title": "Sunflowers",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/436524"
+      },
+      {
+        "title": "Sunflowers (Van Gogh series)",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/Sunflowers_(Van_Gogh_series)"
+      }
+    ],
+    "notes": {
+      "en": "These are not the famous sunflowers in a vase but an earlier work. In the summer of 1887, in Paris, Van Gogh painted cut sunflowers four times. This canvas went to Gauguin, who hung it above his bed in Paris and later sold it to help pay for his voyage to the South Seas.",
+      "fr": "Ce ne sont pas les célèbres tournesols en vase, mais une œuvre antérieure. À Paris, pendant l’été 1887, Van Gogh a peint quatre fois des tournesols coupés. Cette toile est allée à Gauguin, qui l’a accrochée au-dessus de son lit à Paris, puis l’a vendue pour financer son voyage dans les mers du Sud."
+    }
+  },
+  {
+    "id": 333993,
+    "title": "Jane Avril",
+    "artist": "Henri de Toulouse-Lautrec",
+    "year": "1893",
+    "note": "Afişi, Lautrec’in yakın dostu olan dansçı Jane Avril kendisi sipariş etti; 1893’teki gösterisini duyuracaktı. Bacağını havaya atışı onun imzası sayılan bir hareketti. Öndeki kontrbasın sapı da aynı yöne yükseliyor. Her renk için ayrı bir baskı taşı kullanıldı.",
+    "museum": "https://www.metmuseum.org/art/collection/search/333993",
+    "movement": "postimpressionism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/333993",
+    "titles": {
+      "en": "Jane Avril",
+      "fr": "Jane Avril"
+    },
+    "sources": [
+      {
+        "title": "Jane Avril",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/333993"
+      }
+    ],
+    "notes": {
+      "en": "The dancer Jane Avril, a close friend of Lautrec, ordered this poster herself to announce her show in 1893. The high kick was one of her signature moves, and the neck of the double bass in front rises in the same direction. A separate printing stone was used for each colour.",
+      "fr": "La danseuse Jane Avril, amie proche de Lautrec, a elle-même commandé cette affiche pour annoncer son spectacle de 1893. Le lancer de jambe était l’un de ses pas favoris ; au premier plan, le manche de la contrebasse s’élève dans la même direction. Chaque couleur a demandé sa propre pierre lithographique."
+    }
+  },
+  {
+    "id": 437310,
+    "title": "Bir Kış Sabahı Montmartre Bulvarı",
+    "artist": "Camille Pissarro",
+    "year": "1897",
+    "museum": "https://www.metmuseum.org/art/collection/search/437310",
+    "note": "Pissarro 1897’de Paris’te bir otel odası tuttu ve pencereden görünen bulvarı üst üste resmetti. Şubat ile nisan arasında Montmartre Bulvarı’nın on dört ayrı resmini yaptı. Arabaları ve insanları neredeyse kuş bakışı görüyordu. Bu tablo, kışın gri sabah ışığını tutuyor.",
+    "movement": "impressionism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/437310",
+    "titles": {
+      "en": "The Boulevard Montmartre on a Winter Morning",
+      "fr": "Le Boulevard Montmartre, un matin d’hiver"
+    },
+    "sources": [
+      {
+        "title": "The Boulevard Montmartre on a Winter Morning",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/437310"
+      }
+    ],
+    "notes": {
+      "en": "In 1897 Pissarro took a hotel room in Paris and painted the boulevard below his window over and over. Between February and April he made fourteen pictures of the Boulevard Montmartre. He saw the carriages and people almost as a bird would. This one holds the grey light of a winter morning.",
+      "fr": "En 1897, Pissarro a pris une chambre d’hôtel à Paris et a peint maintes fois le boulevard sous sa fenêtre. Entre février et avril, il a réalisé quatorze vues du boulevard Montmartre. Il voyait les voitures et les passants presque comme un oiseau. Celle-ci garde la lumière grise d’un matin d’hiver."
+    }
+  },
+  {
+    "id": 44918,
+    "title": "Hırçın Dalgalar",
+    "artist": "Ogata Kōrin",
+    "year": "yak. 1704–9",
+    "note": "Köpükler suya değil, uzanan pençelere benziyor. Kōrin dalgaların çift çizgisini eski bir Çin yöntemiyle çizdi: İki fırçayı tek elinde birlikte tuttu. Eser altın yaldızlı kâğıt üzerine yapılmış iki kanatlı bir paravan. Hokusai’nin Büyük Dalga’sından yaklaşık yüz yirmi yıl daha eski.",
+    "museum": "https://www.metmuseum.org/art/collection/search/44918",
+    "movement": "japanese",
+    "storySource": "https://www.metmuseum.org/art/collection/search/44918",
+    "titles": {
+      "en": "Rough Waves",
+      "fr": "Vagues déchaînées"
+    },
+    "sources": [
+      {
+        "title": "Rough Waves",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/44918"
+      },
+      {
+        "title": "Rough Waves",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/Rough_Waves"
+      }
+    ],
+    "notes": {
+      "en": "The foam looks less like water than like reaching claws. Kōrin drew the double outlines with an old Chinese method, holding two brushes together in one hand. The work is a two-panel folding screen on gilded paper. It is about 120 years older than Hokusai’s Great Wave.",
+      "fr": "L’écume ressemble moins à de l’eau qu’à des griffes tendues. Kōrin a tracé les doubles contours selon une ancienne méthode chinoise, en tenant deux pinceaux dans une seule main. L’œuvre est un paravent à deux panneaux, sur papier doré. Elle précède d’environ cent vingt ans la Grande Vague de Hokusai."
+    },
+    "years": {
+      "en": "c. 1704–9",
+      "fr": "v. 1704–9"
+    }
+  },
+  {
+    "id": 435702,
+    "title": "At Pazarı",
+    "artist": "Rosa Bonheur",
+    "year": "1852–55",
+    "museum": "https://www.metmuseum.org/art/collection/search/435702",
+    "note": "Bonheur, Paris’teki at pazarına bir buçuk yıl boyunca haftada iki kez gidip çizim yaptı. Dikkat çekmemek için erkek kıyafeti giydi; bunun için polisten izin alması gerekiyordu. Arkada, solda Salpêtrière Hastanesi görünüyor. Beş metreyi aşan tuval 1853 Paris Salonu’nda sergilendi.",
+    "movement": "realism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/435702",
+    "titles": {
+      "en": "The Horse Fair",
+      "fr": "Le Marché aux chevaux"
+    },
+    "sources": [
+      {
+        "title": "The Horse Fair",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/435702"
+      },
+      {
+        "title": "The Horse Fair",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/The_Horse_Fair"
+      }
+    ],
+    "notes": {
+      "en": "For a year and a half Bonheur went to the Paris horse market twice a week to draw. She wore men’s clothes to avoid attention and sought permission from the police to do so. The Salpêtrière hospital can be seen at the back left. The canvas, more than five metres wide, was shown at the Paris Salon of 1853.",
+      "fr": "Pendant un an et demi, Bonheur est allée dessiner deux fois par semaine au marché aux chevaux de Paris. Elle portait des vêtements d’homme pour passer inaperçue et avait demandé pour cela une autorisation à la police. À gauche, au fond, on aperçoit la Salpêtrière. La toile, large de plus de cinq mètres, a été exposée au Salon de 1853."
+    }
+  },
+  {
+    "id": 49157,
+    "title": "Juran ve Yan Wengui Üslubunda Manzara",
+    "artist": "Wang Hui",
+    "year": "1713",
+    "note": "Wang Hui bunu yaptığında yaklaşık seksen yaşındaydı ve altmış yıldır eski ustaları çalışıyordu. Uzun, yumuşak çizgiler 10. yüzyıl ressamı Juran’dan; kısa, keskin vuruşlar ve noktalar Yan Wengui’den geliyor. Rulodaki yazıda, yirmi yıl önce gördüğü iki eski resmin birden aklına düştüğünü anlatıyor.",
+    "museum": "https://www.metmuseum.org/art/collection/search/49157",
+    "movement": "chinese",
+    "storySource": "https://www.metmuseum.org/art/collection/search/49157",
+    "titles": {
+      "en": "Landscape in the Style of Juran and Yan Wengui",
+      "fr": "Paysage dans le style de Juran et Yan Wengui"
+    },
+    "sources": [
+      {
+        "title": "Landscape in the Style of Juran and Yan Wengui",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/49157"
+      }
+    ],
+    "notes": {
+      "en": "Wang Hui was about eighty when he made this, after sixty years of studying the old masters. The long, soft lines come from the 10th-century painter Juran; the short, crisp strokes and dots come from Yan Wengui. In his inscription he says that two old paintings he had seen twenty years earlier suddenly came back to him.",
+      "fr": "Wang Hui avait environ quatre-vingts ans et étudiait les maîtres anciens depuis soixante ans. Les longues lignes souples viennent de Juran, peintre du Xe siècle ; les touches brèves et les points, de Yan Wengui. Dans son inscription, il raconte que deux peintures anciennes, vues vingt ans plus tôt, lui sont soudain revenues en mémoire."
+    }
+  },
+  {
+    "id": 437984,
+    "title": "Ninni",
+    "artist": "Vincent van Gogh",
+    "year": "1889",
+    "note": "Kadın, Van Gogh’un Arles’daki dostu postacı Roulin’in eşi Augustine. Elindeki ip, resimde görünmeyen bir beşiği sallıyor. Van Gogh bu portreyi beş kez yaptı ve Augustine’e birini seçme hakkı verdi. Onun seçtiği bu; Van Gogh da en iyisini aldığını söylemişti.",
+    "museum": "https://www.metmuseum.org/art/collection/search/437984",
+    "movement": "postimpressionism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/437984",
+    "titles": {
+      "en": "Lullaby",
+      "fr": "La Berceuse"
+    },
+    "sources": [
+      {
+        "title": "La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin, 1851–1930)",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/437984"
+      }
+    ],
+    "notes": {
+      "en": "The woman is Augustine, wife of Roulin, the postmaster who was Van Gogh’s friend in Arles. The rope in her hand rocks a cradle we cannot see. Van Gogh painted this portrait five times and let Augustine choose one. This is the one she picked, and he said she had taken the best.",
+      "fr": "La femme est Augustine, l’épouse de Roulin, postier et ami de Van Gogh à Arles. La corde qu’elle tient sert à bercer un berceau que l’on ne voit pas. Van Gogh a peint ce portrait cinq fois et a laissé Augustine en choisir un. Voici celui qu’elle a pris ; selon lui, c’était le meilleur."
+    }
+  },
+  {
+    "id": 671456,
+    "title": "Petit-Gennevilliers Bahçesinde Krizantemler",
+    "artist": "Gustave Caillebotte",
+    "year": "1893",
+    "note": "Caillebotte hem ressam hem tutkulu bir bahçıvandı. Bu krizantemleri Paris yakınındaki Petit-Gennevilliers’de kendisi yetiştirdi. Çiçekleri ufuk ya da vazo olmadan, çok yakından gösterdi. Bu bakış, yemek odasının kapılarını bitki resimleriyle süsleme tasarısıyla ilişkilendiriliyor.",
+    "museum": "https://www.metmuseum.org/art/collection/search/671456",
+    "movement": "impressionism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/671456",
+    "titles": {
+      "en": "Chrysanthemums in the Garden at Petit-Gennevilliers",
+      "fr": "Chrysanthèmes au jardin du Petit-Gennevilliers"
+    },
+    "sources": [
+      {
+        "title": "Chrysanthemums in the Garden at Petit-Gennevilliers",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/671456"
+      }
+    ],
+    "notes": {
+      "en": "Caillebotte was a painter and a devoted gardener. He grew these chrysanthemums himself at Petit-Gennevilliers, near Paris. He shows them from very close, with no horizon and no vase. The view has been connected with his plan to decorate dining-room doors with pictures of plants.",
+      "fr": "Caillebotte était peintre et jardinier passionné. Il a lui-même cultivé ces chrysanthèmes au Petit-Gennevilliers, près de Paris. Il les montre de très près, sans horizon ni vase. On rapproche cette vue de son projet de décorer des portes de salle à manger avec des images de plantes."
+    }
+  },
+  {
+    "id": 437654,
+    "title": "Sirk Gösterisi",
+    "artist": "Georges Seurat",
+    "year": "1887–88",
+    "museum": "https://www.metmuseum.org/art/collection/search/437654",
+    "note": "Gezici Corvi Sirki’nin önünde müzisyenler ve sunucu, izleyiciyi bilet almaya çağırıyor. Sahneyi yukarıdaki dokuz gaz lambası aydınlatıyor; önde yalnız şapkalar görünüyor. Seurat’nın ilk gece resmi buydu. 1888’de sergilendiğinde pek beğenilmedi, bugün en önemli tablolarından sayılıyor.",
+    "movement": "neoimpressionism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/437654",
+    "titles": {
+      "en": "Circus Sideshow",
+      "fr": "Parade de cirque"
+    },
+    "sources": [
+      {
+        "title": "Circus Sideshow (Parade de cirque)",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/437654"
+      },
+      {
+        "title": "Parade de cirque",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/Parade_de_cirque"
+      }
+    ],
+    "notes": {
+      "en": "Outside the travelling Circus Corvi, musicians and a ringmaster try to tempt the crowd to buy tickets. Nine gas lamps light the scene from above, and at the front we see little more than hats. This was Seurat’s first night picture. Few admired it in 1888; today it is counted among his most important works.",
+      "fr": "Devant le cirque ambulant Corvi, des musiciens et le maître de piste essaient d’attirer le public. Neuf becs de gaz éclairent la scène ; au premier plan, on ne voit guère que des chapeaux. C’est le premier tableau nocturne de Seurat. Peu apprécié en 1888, il compte aujourd’hui parmi ses œuvres majeures."
+    }
+  },
+  {
+    "id": 54887,
+    "title": "Fuji Dağı’nın Zirvesi",
+    "artist": "Katsushika Hokusai",
+    "year": "yak. 1800",
+    "note": "Fuji çoğu resimde uzaktaki kusursuz bir üçgendir; burada dağın tepesindeyiz. Bu renkli ağaç baskı yaklaşık 1800’den, yani Hokusai’nin ünlü Fuji dizisinden otuz yıl kadar öncesinden. Sanatçının bu dağa ilgisinin ne kadar eskiye gittiğini gösteriyor. Müze kaydında eser için ayrıca bir açıklama bulunmuyor.",
+    "museum": "https://www.metmuseum.org/art/collection/search/54887",
+    "movement": "japanese",
+    "storySource": "https://www.metmuseum.org/art/collection/search/54887",
+    "titles": {
+      "en": "The Summit of Mount Fuji",
+      "fr": "Le Sommet du mont Fuji"
+    },
+    "sources": [
+      {
+        "title": "The Top of Mount Fuji",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/54887"
+      }
+    ],
+    "notes": {
+      "en": "In most pictures Fuji is a perfect triangle far away; here we are at its summit. This colour woodblock print dates from about 1800, some thirty years before Hokusai’s famous Fuji series. It shows how early the mountain had caught his interest. The museum’s record gives no further commentary on the work.",
+      "fr": "Le plus souvent, le Fuji est un triangle parfait dans le lointain ; ici, nous sommes à son sommet. Cette estampe en couleurs date d’environ 1800, une trentaine d’années avant la célèbre série de Hokusai. Elle montre combien son intérêt pour cette montagne est ancien. La notice du musée ne donne pas d’autre commentaire."
+    },
+    "years": {
+      "en": "c. 1800",
+      "fr": "v. 1800"
+    }
+  },
+  {
+    "id": 436121,
+    "title": "Çiçek Vazosunun Yanında Oturan Kadın",
+    "artist": "Edgar Degas",
+    "year": "1865",
+    "museum": "https://www.metmuseum.org/art/collection/search/436121",
+    "note": "Kocaman buket ortayı kaplamış, kadın kenara çekilmiş ve başka yere bakıyor. Degas insanları poz verirken değil, hayatın içinden yakalanmış gibi göstermek istiyordu. Kadın büyük olasılıkla okul arkadaşı Paul Valpinçon’un eşi. Çiçeklerin türü, resmin bir yaz sonu ziyaretinde yapıldığını düşündürüyor.",
+    "movement": "impressionism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/436121",
+    "titles": {
+      "en": "A Woman Seated beside a Vase of Flowers",
+      "fr": "Femme assise près d’un vase de fleurs"
+    },
+    "sources": [
+      {
+        "title": "A Woman Seated beside a Vase of Flowers (Madame Paul Valpinçon?)",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/436121"
+      }
+    ],
+    "notes": {
+      "en": "A huge bouquet fills the middle while the woman sits to one side and looks away. Degas wanted people to seem caught in the middle of life rather than posing. She is probably the wife of his school friend Paul Valpinçon. The kinds of flowers suggest a visit in late summer.",
+      "fr": "Un énorme bouquet occupe le centre ; la femme, assise de côté, regarde ailleurs. Degas voulait que ses modèles semblent saisis sur le vif plutôt qu’en train de poser. Il s’agit sans doute de l’épouse de son ami d’école Paul Valpinçon. Les espèces de fleurs font penser à une visite de fin d’été."
+    }
+  },
+  {
+    "id": 437869,
+    "title": "Juan de Pareja",
+    "artist": "Velázquez (Diego Rodríguez de Silva y Velázquez)",
+    "year": "1650",
+    "note": "Juan de Pareja, Velázquez’in atölyesinde çalıştırdığı köleleştirilmiş bir adamdı. Portre 1650’de Roma’da, Pantheon’da sergilendi ve ressamların büyük övgüsünü aldı. Pareja 1654’te özgürlüğüne kavuştu ve kendisi de ressam oldu. Başını dik tutuşu ve doğrudan bakışı, resmin en güçlü yanı.",
+    "museum": "https://www.metmuseum.org/art/collection/search/437869",
+    "movement": "baroque",
+    "storySource": "https://www.metmuseum.org/art/collection/search/437869",
+    "titles": {
+      "en": "Juan de Pareja",
+      "fr": "Juan de Pareja"
+    },
+    "sources": [
+      {
+        "title": "Juan de Pareja (ca. 1608–1670)",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/437869"
+      },
+      {
+        "title": "Portrait of Juan de Pareja",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/Portrait_of_Juan_de_Pareja"
+      }
+    ],
+    "notes": {
+      "en": "Juan de Pareja was an enslaved man who worked in Velázquez’s studio. The portrait was shown at the Pantheon in Rome in 1650 and won great praise from other painters. Pareja gained his freedom in 1654 and became a painter himself. His upright bearing and direct gaze give the picture its force.",
+      "fr": "Juan de Pareja était un homme réduit en esclavage qui travaillait dans l’atelier de Velázquez. Exposé au Panthéon de Rome en 1650, le portrait a été très admiré des autres peintres. Affranchi en 1654, Pareja est devenu peintre à son tour. Son port droit et son regard direct font la force du tableau."
+    }
+  },
+  {
+    "id": 436532,
+    "title": "Hasır Şapkalı Otoportre",
+    "artist": "Vincent van Gogh",
+    "year": "1887",
+    "note": "Van Gogh Paris’teki iki yılda yirmiden fazla otoportre yaptı. Nedeni basitti: Model tutacak parası yoktu, o da iyi bir ayna aldı. Kısa ve yan yana renk vuruşlarında, o sıra Paris’te gördüğü yeni resim anlayışının etkisi var. Tuvalin öbür yüzünde patates soyan bir kadın bulunuyor.",
+    "museum": "https://www.metmuseum.org/art/collection/search/436532",
+    "movement": "postimpressionism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/436532",
+    "titles": {
+      "en": "Self-Portrait with a Straw Hat",
+      "fr": "Autoportrait au chapeau de paille"
+    },
+    "sources": [
+      {
+        "title": "Self-Portrait with a Straw Hat (obverse: The Potato Peeler)",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/436532"
+      }
+    ],
+    "notes": {
+      "en": "Van Gogh made more than twenty self-portraits during his two years in Paris. The reason was simple: he could not afford models, so he bought a good mirror. The short strokes of colour set side by side show the new painting he was discovering there. On the other side of the canvas is a woman peeling potatoes.",
+      "fr": "Van Gogh a peint plus de vingt autoportraits pendant ses deux années à Paris. La raison était simple : faute d’argent pour des modèles, il avait acheté un bon miroir. Les courtes touches juxtaposées montrent la peinture nouvelle qu’il y découvrait. Au dos de la toile, une femme épluche des pommes de terre."
+    }
+  },
+  {
+    "id": 12127,
+    "title": "Madame X",
+    "artist": "John Singer Sargent",
+    "year": "1883–84",
+    "note": "Madame X, Paris sosyetesinin tanınmış ismi Virginie Gautreau. Sargent portreyi sipariş almadan, ün kazanmak için yaptı. İlk hâlinde bir askısı omzundan düşüyordu; 1884 Salonu’nda bu alay ve tepki çekti. Sargent askıyı düzeltti, tabloyu yıllarca sakladı ve sonunda en iyi işi olabileceğini söyledi.",
+    "museum": "https://www.metmuseum.org/art/collection/search/12127",
+    "movement": "realism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/12127",
+    "titles": {
+      "en": "Madame X",
+      "fr": "Madame X"
+    },
+    "sources": [
+      {
+        "title": "Madame X (Virginie Amélie Avegno Gautreau)",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/12127"
+      },
+      {
+        "title": "Portrait of Madame X",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/Portrait_of_Madame_X"
+      }
+    ],
+    "notes": {
+      "en": "Madame X was Virginie Gautreau, a well-known figure in Paris society. Sargent painted her without a commission, hoping to make his name. At first one strap slipped from her shoulder, which drew mockery and outrage at the Salon of 1884. He repainted the strap, kept the picture for years, and finally said it might be his best work.",
+      "fr": "Madame X était Virginie Gautreau, figure connue de la société parisienne. Sargent l’a peinte sans commande, pour se faire un nom. Une bretelle tombait d’abord de l’épaule, ce qui a provoqué moqueries et indignation au Salon de 1884. Il a corrigé la bretelle, gardé la toile pendant des années, puis déclaré que c’était peut-être son meilleur tableau."
+    }
+  },
+  {
+    "id": 437261,
+    "title": "Aziz Hieronymus’un Kefareti",
+    "artist": "Joachim Patinir",
+    "year": "yak. 1515",
+    "museum": "https://www.metmuseum.org/art/collection/search/437261",
+    "note": "Patinir alışılmış düzeni tersine çevirdi: Azizler küçük, manzara dev. Üç kanatlı eserde soldan sağa İsa’nın vaftizi, Aziz Hieronymus ve canavarların saldırdığı Aziz Antonius var. Göz, bir hacı gibi manzarada yolculuk etsin istenmiş. Bu yüzden eser manzara resminin dönüm noktalarından sayılıyor.",
+    "movement": "renaissance",
+    "storySource": "https://www.metmuseum.org/art/collection/search/437261",
+    "titles": {
+      "en": "The Penitence of Saint Jerome",
+      "fr": "La Pénitence de saint Jérôme"
+    },
+    "sources": [
+      {
+        "title": "The Penitence of Saint Jerome",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/437261"
+      }
+    ],
+    "notes": {
+      "en": "Patinir reversed the usual order: the saints are small and the landscape is vast. From left to right the three panels show the baptism of Christ, Saint Jerome, and Saint Anthony attacked by monsters. The eye is meant to travel through the scene like a pilgrim. That makes the work a turning point in landscape painting.",
+      "fr": "Patinir a renversé l’ordre habituel : les saints sont petits, le paysage est immense. De gauche à droite, les trois panneaux montrent le baptême du Christ, saint Jérôme et saint Antoine attaqué par des monstres. Le regard doit y voyager comme un pèlerin. C’est pourquoi l’œuvre marque un tournant dans la peinture de paysage."
+    },
+    "years": {
+      "en": "c. 1515",
+      "fr": "v. 1515"
+    }
+  },
+  {
+    "id": 438822,
+    "title": "Aslanın Ziyafeti",
+    "artist": "Henri Rousseau (le Douanier)",
+    "year": "yak. 1907",
+    "note": "Rousseau’nun bitkileri Paris’teki botanik bahçesinde yaptığı çalışmalardan, hayvanları ise dergilerden ve resimli çocuk kitaplarından geliyor. Orman bu yüzden hem tanıdık hem düş gibi. Sanatçıya “Gümrükçü” denirdi, çünkü geçimini uzun süre gümrük memuru olarak sağlamıştı.",
+    "museum": "https://www.metmuseum.org/art/collection/search/438822",
+    "movement": "postimpressionism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/438822",
+    "titles": {
+      "en": "The Repast of the Lion",
+      "fr": "Le Repas du lion"
+    },
+    "sources": [
+      {
+        "title": "The Repast of the Lion",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/438822"
+      }
+    ],
+    "notes": {
+      "en": "Rousseau’s plants come from studies he made in the botanical gardens of Paris, his animals from magazines and illustrated children’s books. That is why the jungle feels both familiar and dreamlike. He was nicknamed “le Douanier”, the customs officer, after the job he had held.",
+      "fr": "Les plantes de Rousseau viennent d’études faites au jardin botanique de Paris, ses animaux de revues et de livres illustrés pour enfants. Voilà pourquoi sa jungle paraît à la fois familière et rêvée. On l’appelait « le Douanier » en raison de l’emploi qu’il avait occupé."
+    },
+    "years": {
+      "en": "c. 1907",
+      "fr": "v. 1907"
+    }
+  },
+  {
+    "id": 436096,
+    "title": "Müjde",
+    "artist": "Gerard David",
+    "year": "1506",
+    "museum": "https://www.metmuseum.org/art/collection/search/436096",
+    "note": "Melek Cebrail, Meryem’e İsa’yı doğuracağını haber veriyor. Bu iki pano, Cenova yakınındaki bir manastırın çok katlı sunağının parçasıydı ve yukarıda duruyordu. David, aşağıdan bakılacağını düşünerek figürlerin boyunu ve perspektifi ona göre ayarladı. Üslubunda Kuzey Avrupa ile İtalya bir arada.",
+    "movement": "renaissance",
+    "storySource": "https://www.metmuseum.org/art/collection/search/436096",
+    "titles": {
+      "en": "The Annunciation",
+      "fr": "L’Annonciation"
+    },
+    "sources": [
+      {
+        "title": "The Annunciation",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/436096"
+      }
+    ],
+    "notes": {
+      "en": "The angel Gabriel tells Mary that she will give birth to Jesus. These two panels belonged to a many-tiered altarpiece in an abbey near Genoa and stood high up. David adjusted the size of the figures and the perspective because they would be seen from below. His style brings northern Europe and Italy together.",
+      "fr": "L’ange Gabriel annonce à Marie qu’elle donnera naissance à Jésus. Ces deux panneaux faisaient partie d’un retable à plusieurs étages, dans une abbaye près de Gênes, et se trouvaient en hauteur. David a adapté la taille des figures et la perspective, car on les voyait d’en bas. Son style réunit l’Europe du Nord et l’Italie."
+    }
+  },
+  {
+    "id": 437470,
+    "title": "Mağaranın Ağzı",
+    "artist": "Hubert Robert",
+    "year": "1784",
+    "note": "Tablo, kralın kardeşi Artois kontunun Paris yakınında yaptırdığı köşk için hazırlandı. Kont, Kraliçe Marie Antoinette ile iddiaya girmişti; sekiz yüzden fazla işçi köşkü altmış dört günde bitirdi. Robert’in altı İtalya manzarası banyo odasına asıldı. Hepsinde suyun yer alması bu yüzden.",
+    "museum": "https://www.metmuseum.org/art/collection/search/437470",
+    "movement": "neoclassical",
+    "storySource": "https://www.metmuseum.org/art/collection/search/437470",
+    "titles": {
+      "en": "The Mouth of a Cave",
+      "fr": "L’Entrée d’une grotte"
+    },
+    "sources": [
+      {
+        "title": "The Mouth of a Cave",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/437470"
+      }
+    ],
+    "notes": {
+      "en": "The painting was made for a pavilion that the king’s brother, the comte d’Artois, built near Paris. He had made a bet with Queen Marie Antoinette, and more than eight hundred workers finished the building in sixty-four days. Robert’s six Italian landscapes hung in the bathing room, which is why water runs through them all.",
+      "fr": "Le tableau a été peint pour un pavillon que le comte d’Artois, frère du roi, a fait bâtir près de Paris. Il avait fait un pari avec Marie-Antoinette, et plus de huit cents ouvriers ont achevé l’édifice en soixante-quatre jours. Les six paysages italiens de Robert ornaient la salle de bains : l’eau y est donc partout présente."
+    }
+  },
+  {
+    "id": 436944,
+    "title": "İspanyol Şarkıcı",
+    "artist": "Édouard Manet",
+    "year": "1860",
+    "museum": "https://www.metmuseum.org/art/collection/search/436944",
+    "note": "Manet’ye 1861 Salonu’nda ilk büyük başarısını bu tablo getirdi. O yıllarda Paris’te İspanya modası vardı. Ama dikkatli bakınca oyun ortaya çıkıyor: Şarkıcı solak, gitar ise sağ elle çalanlar için telli. Giysiler de atölyedeki kostümlerden derlenmiş. Yani karşımızda poz veren bir model var.",
+    "movement": "realism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/436944",
+    "titles": {
+      "en": "The Spanish Singer",
+      "fr": "Le Chanteur espagnol"
+    },
+    "sources": [
+      {
+        "title": "The Spanish Singer",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/436944"
+      },
+      {
+        "title": "The Spanish Singer",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/The_Spanish_Singer"
+      }
+    ],
+    "notes": {
+      "en": "This painting brought Manet his first great success, at the Salon of 1861, when all things Spanish were in fashion in Paris. Look closely and the staging shows: the singer is left-handed, but the guitar is strung for a right-handed player. His clothes were put together from studio costumes. We are looking at a model at work.",
+      "fr": "Ce tableau a valu à Manet son premier grand succès, au Salon de 1861, quand l’Espagne était à la mode à Paris. En regardant bien, on voit la mise en scène : le chanteur est gaucher, mais la guitare est montée pour un droitier. Ses habits viennent des costumes de l’atelier. C’est bien un modèle qui pose devant nous."
+    }
+  },
+  {
+    "id": 437397,
+    "title": "Otoportre",
+    "artist": "Rembrandt (Rembrandt van Rijn)",
+    "year": "1660",
+    "note": "Rembrandt burada elli dört yaşında. İflas etmiş, sanat koleksiyonu açık artırmayla satılmıştı. Yüzündeki kırışıklıkları saklamadı; tersine, kalın boya katmanlarıyla öne çıkardı. Kırktan fazla otoportre yaptı ve bunlar daha kendisi hayattayken koleksiyoncuların aradığı resimlerdi.",
+    "museum": "https://www.metmuseum.org/art/collection/search/437397",
+    "movement": "baroque",
+    "storySource": "https://www.metmuseum.org/art/collection/search/437397",
+    "titles": {
+      "en": "Self-Portrait",
+      "fr": "Autoportrait"
+    },
+    "sources": [
+      {
+        "title": "Self-Portrait",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/437397"
+      },
+      {
+        "title": "Self-Portrait (Rembrandt, Altman)",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/Self-Portrait_(Rembrandt,_Altman)"
+      }
+    ],
+    "notes": {
+      "en": "Rembrandt is fifty-four here. He had gone bankrupt, and his art collection had been sold at auction. He did not hide the lines of his face but brought them out with thick layers of paint. He made more than forty self-portraits, and collectors already wanted them during his lifetime.",
+      "fr": "Rembrandt a ici cinquante-quatre ans. Il avait fait faillite et sa collection d’art avait été vendue aux enchères. Loin de cacher ses rides, il les a fait ressortir par d’épaisses couches de peinture. Il a peint plus de quarante autoportraits, que les collectionneurs recherchaient déjà de son vivant."
+    }
+  },
+  {
+    "id": 436065,
+    "title": "Çocuklar ve Bir İnek",
+    "artist": "Aelbert Cuyp’a atfedilir",
+    "year": "1635–39",
+    "museum": "https://www.metmuseum.org/art/collection/search/436065",
+    "note": "Eser yaklaşık 1635–39’a tarihleniyor. Aelbert Cuyp 1620’de doğduğuna göre, resim onunsa daha ergenlik yıllarında yapmış demektir. Müze tabloyu kesin olarak ona ait saymıyor, “Cuyp’a atfedilir” diyor. Cuyp sonraki yıllarda da sığırları ve çobanları sık sık resmetti.",
+    "movement": "baroque",
+    "storySource": "https://www.metmuseum.org/art/collection/search/436065",
+    "titles": {
+      "en": "Children and a Cow",
+      "fr": "Des enfants et une vache"
+    },
+    "sources": [
+      {
+        "title": "Children and a Cow",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/436065"
+      }
+    ],
+    "notes": {
+      "en": "The work is dated to about 1635–39. Aelbert Cuyp was born in 1620, so if it is his, he painted it as a teenager. The museum does not give it to him with certainty and calls it “attributed to Cuyp”. In later years he often returned to cattle and herdsmen.",
+      "fr": "L’œuvre est datée d’environ 1635–1639. Aelbert Cuyp étant né en 1620, il l’aurait peinte à l’adolescence, si elle est bien de lui. Le musée n’en est pas certain et la dit « attribuée à Cuyp ». Par la suite, il a souvent peint des vaches et des bergers."
+    },
+    "artists": {
+      "en": "Attributed to Aelbert Cuyp",
+      "fr": "Attribué à Aelbert Cuyp"
+    }
+  },
+  {
+    "id": 437444,
+    "title": "Anne Dashwood Portresi",
+    "artist": "Sir Joshua Reynolds",
+    "year": "1764",
+    "note": "Anne Dashwood, 1764’teki düğününden önceki ay Reynolds’a dört kez poz verdi. Elindeki değnekle çoban kızı kılığında, ama üzerinde modaya uygun tül, yakut ve inciler var. Bu kadar solgun görünmesinin bir nedeni de ten renklerinin zamanla uçmuş olması.",
+    "museum": "https://www.metmuseum.org/art/collection/search/437444",
+    "movement": "rococo",
+    "storySource": "https://www.metmuseum.org/art/collection/search/437444",
+    "titles": {
+      "en": "Portrait of Anne Dashwood",
+      "fr": "Portrait d’Anne Dashwood"
+    },
+    "sources": [
+      {
+        "title": "Anne Dashwood (1743–1830), Later Countess of Galloway",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/437444"
+      }
+    ],
+    "notes": {
+      "en": "Anne Dashwood sat for Reynolds four times in the month before her wedding in 1764. She holds a crook and plays the part of a shepherdess, yet she wears fashionable gauze, rubies and pearls. One reason she looks so pale is that the flesh colours have faded over time.",
+      "fr": "Anne Dashwood a posé quatre fois pour Reynolds dans le mois précédant son mariage, en 1764. Houlette en main, elle joue la bergère, mais elle porte une gaze à la mode, des rubis et des perles. Si elle paraît si pâle, c’est en partie parce que les tons de la chair se sont effacés avec le temps."
+    }
+  },
+  {
+    "id": 437394,
+    "title": "Homeros Büstüyle Aristoteles",
+    "artist": "Rembrandt (Rembrandt van Rijn)",
+    "year": "1653",
+    "museum": "https://www.metmuseum.org/art/collection/search/437394",
+    "note": "Filozof Aristoteles, kendisinden yüzyıllar önce yaşamış şair Homeros’un büstüne elini koymuş. Üzerindeki altın zincirde öğrencisi Büyük İskender’in madalyonu asılı. Yaygın yoruma göre dünyevi başarı ile düşüncenin değerini tartıyor. Tabloyu Sicilyalı soylu Antonio Ruffo, konu belirtmeden sipariş etmişti.",
+    "movement": "baroque",
+    "storySource": "https://www.metmuseum.org/art/collection/search/437394",
+    "titles": {
+      "en": "Aristotle with a Bust of Homer",
+      "fr": "Aristote contemplant le buste d’Homère"
+    },
+    "sources": [
+      {
+        "title": "Aristotle with a Bust of Homer",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/437394"
+      },
+      {
+        "title": "Aristotle with a Bust of Homer",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/Aristotle_with_a_Bust_of_Homer"
+      }
+    ],
+    "notes": {
+      "en": "The philosopher Aristotle rests his hand on a bust of the poet Homer, who lived centuries before him. From his gold chain hangs a medallion of his pupil Alexander the Great. He is usually thought to be weighing worldly success against the life of the mind. The Sicilian nobleman Antonio Ruffo ordered the painting without naming a subject.",
+      "fr": "Le philosophe Aristote pose la main sur le buste d’Homère, poète qui a vécu des siècles avant lui. À sa chaîne d’or pend un médaillon de son élève Alexandre le Grand. On pense en général qu’il compare la réussite matérielle et la vie de l’esprit. Le noble sicilien Antonio Ruffo avait commandé le tableau sans en fixer le sujet."
+    }
+  },
+  {
+    "id": 437329,
+    "title": "Sabin Kadınlarının Kaçırılması",
+    "artist": "Nicolas Poussin",
+    "year": "muhtemelen 1633–34",
+    "note": "Efsaneye göre ilk Romalılar komşuları Sabinleri davet edip genç kadınlarını zorla kaçırdı. Solda yüksekte duran Romulus pelerinini kaldırıyor; saldırının işareti bu. Sağdaki askerin bedene oturan sarı zırhı, Poussin’in Antik Roma’yı ne kadar yakından incelediğini gösteriyor.",
+    "museum": "https://www.metmuseum.org/art/collection/search/437329",
+    "movement": "baroque",
+    "storySource": "https://www.metmuseum.org/art/collection/search/437329",
+    "titles": {
+      "en": "The Abduction of the Sabine Women",
+      "fr": "L’Enlèvement des Sabines"
+    },
+    "sources": [
+      {
+        "title": "The Abduction of the Sabine Women",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/437329"
+      }
+    ],
+    "notes": {
+      "en": "According to legend, the first Romans invited their neighbours, the Sabines, and carried off their young women by force. Romulus, standing high on the left, lifts his cloak as the signal to attack. The close-fitting yellow armour of the soldier on the right shows how carefully Poussin had studied ancient Rome.",
+      "fr": "Selon la légende, les premiers Romains invitèrent leurs voisins sabins et enlevèrent de force leurs jeunes femmes. Debout en hauteur, à gauche, Romulus soulève son manteau : c’est le signal de l’attaque. L’armure jaune et ajustée du soldat de droite montre avec quel soin Poussin avait étudié la Rome antique."
+    },
+    "years": {
+      "en": "probably 1633–34",
+      "fr": "probablement 1633–34"
+    }
+  },
+  {
+    "id": 436157,
+    "title": "Ukrayna Giysili Dansçı",
+    "artist": "Edgar Degas",
+    "year": "1899",
+    "museum": "https://www.metmuseum.org/art/collection/search/436157",
+    "note": "Degas 1899’da Ukrayna halk giysileri içindeki dansçılardan oluşan bir dizi yaptı ve bunlara “renk cümbüşü” anlamında bir ad taktı. Çizgi ile renk burada iç içe geçiyor. Fransa’nın 1894’te Rus İmparatorluğu’yla kurduğu ittifak, o dönem imparatorluğun parçası olan Ukrayna’nın kültürüne ilgiyi artırmıştı.",
+    "movement": "impressionism",
+    "storySource": "https://www.metmuseum.org/art/collection/search/436157",
+    "titles": {
+      "en": "Dancer in Ukrainian Dress",
+      "fr": "Danseuse en costume ukrainien"
+    },
+    "sources": [
+      {
+        "title": "Dancer in Ukrainian Dress",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/436157"
+      }
+    ],
+    "notes": {
+      "en": "In 1899 Degas made a series of dancers in Ukrainian folk dress, which he described as orgies of colour. Line and colour are woven together here. France’s alliance with the Russian Empire in 1894 had increased interest in the culture of Ukraine, which was then part of that empire.",
+      "fr": "En 1899, Degas a réalisé une série de danseuses en costume populaire ukrainien, qu’il qualifiait d’orgies de couleur. La ligne et la couleur s’y entremêlent. L’alliance de la France avec l’Empire russe, en 1894, avait éveillé l’intérêt pour la culture de l’Ukraine, qui faisait alors partie de cet empire."
+    }
+  },
+  {
+    "id": 437487,
+    "title": "Francesco d’Este",
+    "artist": "Rogier van der Weyden",
+    "year": "yak. 1460",
+    "note": "Francesco, Ferrara hükümdarının evlilik dışı oğluydu; eğitim ve askerlik öğrenmesi için Kuzey’e gönderilmişti. Uzun süre portredekinin babası olduğu sanıldı, kimliği ancak 1939’da belirlendi. Elindeki çekiç ile yüzük bir turnuva ödülü ya da güç simgesi olabilir; kesin anlamı bilinmiyor.",
+    "museum": "https://www.metmuseum.org/art/collection/search/437487",
+    "movement": "renaissance",
+    "storySource": "https://www.metmuseum.org/art/collection/search/437487",
+    "titles": {
+      "en": "Francesco d’Este",
+      "fr": "Francesco d’Este"
+    },
+    "sources": [
+      {
+        "title": "Francesco d'Este (born ca. 1429, died after 1486)",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/437487"
+      },
+      {
+        "title": "Portrait of Francesco d'Este",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/Portrait_of_Francesco_d%27Este"
+      }
+    ],
+    "notes": {
+      "en": "Francesco was the illegitimate son of the ruler of Ferrara, sent north to be educated and trained as a soldier. For a long time the sitter was taken for his father; he was only identified in 1939. The hammer and ring he holds may be tournament prizes or signs of power, but their exact meaning is unknown.",
+      "fr": "Francesco était le fils illégitime du seigneur de Ferrare, envoyé dans le Nord pour s’instruire et apprendre le métier des armes. On a longtemps cru voir ici son père ; il n’a été identifié qu’en 1939. Le marteau et l’anneau sont peut-être des prix de tournoi ou des signes de pouvoir, mais leur sens exact reste inconnu."
+    },
+    "years": {
+      "en": "c. 1460",
+      "fr": "v. 1460"
+    }
+  },
+  {
+    "id": 451739,
+    "title": "Saz Yapraklı, Laleli ve Sümbüllü Çini",
+    "artist": "İznik atölyesi (atfedilen)",
+    "year": "16. yüzyılın üçüncü çeyreği",
+    "note": "Uzun, dişli yaprağa “saz” denir. Bu üslup İran’dan gelip 16. yüzyıl ortasında Osmanlı sarayına yerleşti. Yaprağın üstünden bir lale geçiyor, arkada bahar dalları ve madalyonlar var. Bu tek karo büyük bir duvar panosunun parçasıydı; bütünü çok daha çarpıcı olmalı.",
+    "museum": "https://www.metmuseum.org/art/collection/search/451739",
+    "storySource": "https://www.metmuseum.org/art/collection/search/451739",
+    "movement": "ottoman",
+    "titles": {
+      "en": "Tile with a Saz Leaf, Tulips, and Hyacinths",
+      "fr": "Carreau à feuille saz, tulipes et jacinthes"
+    },
+    "sources": [
+      {
+        "title": "Tile with Saz Leave, Tulips, and Hyacinth Flowers",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/451739"
+      }
+    ],
+    "notes": {
+      "en": "The long, toothed leaf is called “saz”. The style came from Iran and took root at the Ottoman court in the mid-16th century. A tulip lies across the leaf, with blossoming branches and medallions behind it. This single tile was part of a large wall panel, which must have been far more striking as a whole.",
+      "fr": "La longue feuille dentelée est appelée « saz ». Venu d’Iran, ce style s’est imposé à la cour ottomane au milieu du XVIe siècle. Une tulipe recouvre la feuille ; derrière, on voit des branches fleuries et des médaillons. Ce carreau faisait partie d’un grand panneau mural, dont l’ensemble devait être bien plus saisissant."
+    },
+    "years": {
+      "en": "third quarter of the 16th century",
+      "fr": "troisième quart du XVIe siècle"
+    },
+    "artists": {
+      "en": "Attributed to Iznik workshops",
+      "fr": "Attribué aux ateliers d’Iznik"
+    }
+  },
+  {
+    "id": 452111,
+    "title": "Sede Bayramı",
+    "artist": "Sultan Muhammed’e atfedilir",
+    "year": "yak. 1525",
+    "note": "Şehnâme’ye göre Kral Hûşeng bir ejderhaya taş atar. Taş kayaya çarpınca kıvılcım çıkar ve insanlar ateşi bulur; bu şölen onu kutluyor. Sayfa, Tebriz’de Şah Tahmasp için hazırlanan ünlü nüshadan. Kitap 1568’de Osmanlı padişahı II. Selim’e armağan edildi, 1970’lerde ise yaprakları dağıtıldı.",
+    "museum": "https://www.metmuseum.org/art/collection/search/452111",
+    "storySource": "https://www.metmuseum.org/art/collection/search/452111",
+    "movement": "persian",
+    "titles": {
+      "en": "The Feast of Sada",
+      "fr": "La Fête de Sadeh"
+    },
+    "sources": [
+      {
+        "title": "\"The Feast of Sada\", Folio 22v from the Shahnama (Book of Kings) of Shah Tahmasp",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/452111"
+      },
+      {
+        "title": "Shahnameh of Shah Tahmasp",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/Shahnameh_of_Shah_Tahmasp"
+      }
+    ],
+    "notes": {
+      "en": "In the Shahnama, King Hushang throws a stone at a dragon. It strikes a rock, sparks fly, and people discover fire; this feast celebrates the event. The page comes from the famous copy made in Tabriz for Shah Tahmasp. The book was given to the Ottoman sultan Selim II in 1568, and its pages were dispersed in the 1970s.",
+      "fr": "Dans le Shâhnâmeh, le roi Houshang lance une pierre sur un dragon. Elle heurte un rocher, des étincelles jaillissent et les hommes découvrent le feu ; ce banquet célèbre l’événement. La page vient du célèbre manuscrit fait à Tabriz pour Shah Tahmasp. Le livre a été offert au sultan ottoman Selim II en 1568, puis dispersé dans les années 1970."
+    },
+    "years": {
+      "en": "c. 1525",
+      "fr": "v. 1525"
+    },
+    "artists": {
+      "en": "Attributed to Sultan Muhammad",
+      "fr": "Attribué à Sultan Muhammad"
+    }
+  },
+  {
+    "id": 254869,
+    "title": "Herakles ve Nemea Aslanı",
+    "artist": "E Grubu’ndan bir ressama atfedilir",
+    "year": "yak. MÖ 540",
+    "note": "Herakles’in ünlü görevlerinden ikisi bu amforanın iki yüzünde: Bir yanda Nemea aslanıyla güreşiyor, öbür yanda üç gövdeli Geryon’la dövüşüyor. “E Grubu” bir kişinin değil, MÖ 6. yüzyıl ortasında çalışan bir atölyenin adı. Siyah figür tekniğinin en büyük ustası Eksekias da burada yetişti.",
+    "museum": "https://www.metmuseum.org/art/collection/search/254869",
+    "storySource": "https://www.metmuseum.org/art/collection/search/254869",
+    "movement": "classical",
+    "titles": {
+      "en": "Heracles and the Nemean Lion",
+      "fr": "Héraclès et le lion de Némée"
+    },
+    "sources": [
+      {
+        "title": "Terracotta amphora (jar)",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/254869"
+      }
+    ],
+    "notes": {
+      "en": "Two of Herakles’ famous labours appear on the two sides of this amphora: on one he wrestles the Nemean lion, on the other he fights the three-bodied Geryon. “Group E” is not a person but a workshop active in the mid-6th century BCE. Exekias, the greatest master of the black-figure technique, began there.",
+      "fr": "Deux travaux célèbres d’Héraclès ornent cette amphore : d’un côté, il lutte contre le lion de Némée ; de l’autre, il combat Géryon aux trois corps. Le « Groupe E » n’est pas une personne, mais un atelier actif au milieu du VIe siècle av. J.-C. Exékias, le plus grand maître de la figure noire, y a débuté."
+    },
+    "years": {
+      "en": "c. 540 BCE",
+      "fr": "v. 540 av. J.-C."
+    },
+    "artists": {
+      "en": "Attributed to a painter of Group E",
+      "fr": "Attribué à un peintre du Groupe E"
+    }
+  },
+  {
+    "id": 470267,
+    "title": "Hamam Zemininden Mozaik Parçası",
+    "artist": "Bizans",
+    "year": "537–538",
+    "note": "Bu çiçekli mozaik, bugünkü Antakya’da bir halk hamamının zeminindeydi. Yunanca bir yazıt hamamın 537–538’de onarıldığını söylüyor. Onarımın nedeni büyük olasılıkla kenti yıkan 526 depremiydi. Antakya o dönemde Bizans’ın en önemli yönetim, ticaret ve din merkezlerinden biriydi.",
+    "museum": "https://www.metmuseum.org/art/collection/search/470267",
+    "storySource": "https://www.metmuseum.org/art/collection/search/470267",
+    "movement": "byzantine",
+    "titles": {
+      "en": "Section of a Marble Mosaic Bathhouse Floor",
+      "fr": "Fragment de mosaïque en marbre du sol de bains"
+    },
+    "sources": [
+      {
+        "title": "Section of a Marble Mosaic Bathhouse Floor",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/470267"
+      }
+    ],
+    "notes": {
+      "en": "This floral mosaic came from the floor of a public bath in Antioch, today’s Antakya. A Greek inscription says that the bath was restored in 537–538, probably because of the great earthquake of 526. Antioch was then one of the main centres of government, trade and religion in the Byzantine Empire.",
+      "fr": "Cette mosaïque fleurie couvrait le sol d’un bain public d’Antioche, l’actuelle Antakya. Une inscription grecque indique que le bain a été restauré en 537–538, sans doute après le grand séisme de 526. Antioche était alors l’un des principaux centres administratifs, commerciaux et religieux de l’Empire byzantin."
+    },
+    "artists": {
+      "en": "Byzantine",
+      "fr": "Art byzantin"
+    }
+  },
+  {
+    "id": 467524,
+    "title": "Teslis · Bir Dua Kitabından Yaprak",
+    "artist": "Kuzey Fransa",
+    "year": "15. yüzyılın sonu",
+    "note": "Saatler kitabı, Orta Çağ’da dindar insanların günün belirli saatlerinde okuduğu kişisel dua kitabıydı. Bu yaprakta Teslis, yani Baba, Oğul ve Kutsal Ruh var. Resim bölümü yalnız beş santim kadar. Parşömen üstüne tempera, mürekkep ve toz altınla yapılmış.",
+    "museum": "https://www.metmuseum.org/art/collection/search/467524",
+    "storySource": "https://www.metmuseum.org/art/collection/search/467524",
+    "movement": "medieval",
+    "titles": {
+      "en": "The Trinity, from a Book of Hours",
+      "fr": "La Trinité, feuillet d’un livre d’heures"
+    },
+    "sources": [
+      {
+        "title": "Manuscript Illumination with the Trinity, from a Book of Hours",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/467524"
+      },
+      {
+        "title": "Book of hours",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/Book_of_hours"
+      }
+    ],
+    "notes": {
+      "en": "A book of hours was a personal prayer book that devout people of the Middle Ages read at set times of the day. This leaf shows the Trinity: Father, Son and Holy Spirit. The picture itself measures only about five centimetres. It was made on parchment with tempera, ink and powdered gold.",
+      "fr": "Le livre d’heures était un livre de prières personnel, que les fidèles du Moyen Âge lisaient à des moments précis de la journée. Ce feuillet montre la Trinité : le Père, le Fils et le Saint-Esprit. L’image elle-même ne mesure qu’environ cinq centimètres. Elle est faite sur parchemin, à la détrempe, à l’encre et à la poudre d’or."
+    },
+    "years": {
+      "en": "late 15th century",
+      "fr": "fin du XVe siècle"
+    },
+    "artists": {
+      "en": "Northern France",
+      "fr": "Nord de la France"
+    }
+  },
+  {
+    "id": 437380,
+    "title": "Apollon’un Arabası",
+    "artist": "Odilon Redon",
+    "year": "1905–1916",
+    "note": "Redon 1900 civarında ünlü siyah çizimlerini bırakıp renge yöneldi. Güneşin atlarını otuzdan fazla kez resmetti. Arabayı bazen ışık tanrısı Apollon, bazen onu sürmeye kalkıp düşen Phaethon kullanır. Bu sürümde yer çizgisi hiç yok; atlar uçsuz bucaksız bir gökte koşuyor.",
+    "museum": "https://www.metmuseum.org/art/collection/search/437380",
+    "storySource": "https://www.metmuseum.org/art/collection/search/437380",
+    "movement": "symbolism",
+    "titles": {
+      "en": "The Chariot of Apollo",
+      "fr": "Le Char d’Apollon"
+    },
+    "sources": [
+      {
+        "title": "The Chariot of Apollo",
+        "publisher": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/art/collection/search/437380"
+      }
+    ],
+    "notes": {
+      "en": "Around 1900 Redon gave up his famous black drawings and turned to colour. He pictured the horses of the sun more than thirty times. The chariot is driven sometimes by Apollo, god of light, and sometimes by Phaethon, who tried to steer it and fell. In this version there is no ground at all, and the horses run through an endless sky.",
+      "fr": "Vers 1900, Redon a délaissé ses célèbres dessins noirs pour la couleur. Il a représenté plus de trente fois les chevaux du soleil. Le char est conduit tantôt par Apollon, dieu de la lumière, tantôt par Phaéton, qui voulut le diriger et tomba. Ici, il n’y a aucun sol : les chevaux courent dans un ciel sans fin."
+    }
+  },
+  {
+    "id": 715339,
+    "title": "Natürmort",
+    "artist": "María Blanchard",
+    "year": "yak. 1916",
+    "note": "İspanyol ressam Blanchard, Paris’te 1916–1919 arasında Kübist olarak çalıştı. Nesneleri aynı anda birkaç açıdan gösterdi. Tuvale kum ve üç boyutlu parçalar ekledi; bu, onu öbür Kübistlerden ayırıyordu. Bir dönem aynı atölyeyi paylaştığı Diego Rivera, onun işlerini Picasso’dan sonraki en iyi Kübist eserler sayıyordu.",
+    "museum": "https://www.clevelandart.org/art/2026.37",
+    "storySource": "https://www.clevelandart.org/art/2026.37",
+    "movement": "cubism",
+    "titles": {
+      "en": "Still Life",
+      "fr": "Nature morte"
+    },
+    "sources": [
+      {
+        "title": "Still Life",
+        "publisher": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/art/2026.37"
+      }
+    ],
+    "notes": {
+      "en": "The Spanish painter Blanchard worked as a Cubist in Paris from 1916 to 1919. She showed objects from several angles at once. She added sand and three-dimensional pieces to the canvas, which set her apart from other Cubists. Diego Rivera, who once shared a studio with her, ranked her Cubist works second only to Picasso’s.",
+      "fr": "La peintre espagnole Blanchard a pratiqué le cubisme à Paris de 1916 à 1919. Elle montrait les objets sous plusieurs angles à la fois. Elle ajoutait à la toile du sable et des éléments en relief, ce qui la distinguait des autres cubistes. Diego Rivera, avec qui elle a partagé un atelier, plaçait ses œuvres cubistes juste après celles de Picasso."
+    },
+    "years": {
+      "en": "c. 1916",
+      "fr": "v. 1916"
+    }
+  },
+  {
+    "id": 146135,
+    "title": "Hareket",
+    "artist": "Umberto Boccioni",
+    "year": "20. yüzyılın başı",
+    "note": "Boccioni, hızı ve hareketi yücelten İtalyan akımı Fütürizmin öncülerindendi. Bu taş baskıda (litografi) üst üste binen yaylar ve çapraz çizgiler hareketin kendisini göstermeye çalışıyor. Sanatçı 1916’da, otuz üç yaşında öldü; yine de sonraki kuşakları derinden etkiledi.",
+    "museum": "https://www.clevelandart.org/art/1971.38",
+    "storySource": "https://www.clevelandart.org/art/1971.38",
+    "movement": "futurism",
+    "titles": {
+      "en": "Movement",
+      "fr": "Mouvement"
+    },
+    "sources": [
+      {
+        "title": "Movement",
+        "publisher": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/art/1971.38"
+      },
+      {
+        "title": "Umberto Boccioni",
+        "publisher": "Wikipedia (English)",
+        "url": "https://en.wikipedia.org/wiki/Umberto_Boccioni"
+      }
+    ],
+    "notes": {
+      "en": "Boccioni was a leading figure in Futurism, the Italian movement that celebrated speed and motion. In this lithograph, overlapping arcs and slanting lines try to show movement itself. He died in 1916 at the age of thirty-three, yet he had a deep influence on later artists.",
+      "fr": "Boccioni était l’une des grandes figures du futurisme, mouvement italien qui célébrait la vitesse et le mouvement. Dans cette lithographie, des arcs superposés et des lignes obliques cherchent à montrer le mouvement lui-même. Mort en 1916, à trente-trois ans, il a pourtant profondément marqué les artistes suivants."
+    },
+    "years": {
+      "en": "early 20th century",
+      "fr": "début du XXe siècle"
+    }
+  },
+  {
+    "id": 143278,
+    "title": "Kırmızı, Sarı ve Mavili Kompozisyon",
+    "artist": "Piet Mondrian",
+    "year": "1927",
+    "note": "Mondrian doğadan görüntüleri tümüyle bıraktı. Geriye yatay ve dikey çizgiler, üç ana renk, siyah ve beyaz kaldı. Birinci Dünya Savaşı’nın yıkımından sonra, herkesin anlayacağı böyle bir görsel dilin daha uyumlu bir toplum kurabileceğine inanıyordu. Kenardaki ince gri çerçeveyi de kendisi yaptı.",
+    "museum": "https://www.clevelandart.org/art/1967.215",
+    "storySource": "https://www.clevelandart.org/art/1967.215",
+    "movement": "abstraction",
+    "titles": {
+      "en": "Composition with Red, Yellow, and Blue",
+      "fr": "Composition en rouge, jaune et bleu"
+    },
+    "sources": [
+      {
+        "title": "Composition with Red, Yellow, and Blue",
+        "publisher": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/art/1967.215"
+      }
+    ],
+    "notes": {
+      "en": "Mondrian gave up images of nature entirely. What remained were horizontal and vertical lines, three primary colours, black and white. After the destruction of the First World War, he believed that a visual language open to everyone could help build a more harmonious society. The narrow grey frame around the edge is his own.",
+      "fr": "Mondrian a entièrement renoncé aux images de la nature. Restent des lignes horizontales et verticales, trois couleurs primaires, le noir et le blanc. Après les ravages de la Première Guerre mondiale, il pensait qu’un langage visuel compris de tous pouvait aider à bâtir une société plus harmonieuse. L’étroit cadre gris du bord est de sa main."
+    }
+  },
+  {
+    "id": 173164,
+    "title": "Kemanlı İlham Perisi Paravanı",
+    "artist": "Paul Fehér · Rose Iron Works",
+    "year": "1930",
+    "note": "Paravanı, Cleveland’daki demir atölyesi Rose Iron Works için Paris’ten gelen genç tasarımcı Paul Fehér çizdi. Çelik ve pirinç üzerine gümüş ve altın kaplama var. Geometrik desenler ve sadeleştirilmiş bitkiler Art Déco’nun tipik özellikleri. Müze, ortadaki figürü ünlü şarkıcı Josephine Baker’a benzetiyor.",
+    "museum": "https://www.clevelandart.org/art/2020.216",
+    "storySource": "https://www.clevelandart.org/art/2020.216",
+    "movement": "artDeco",
+    "titles": {
+      "en": "Muse with Violin Screen",
+      "fr": "Paravent à la muse au violon"
+    },
+    "sources": [
+      {
+        "title": "Muse with Violin Screen",
+        "publisher": "The Cleveland Museum of Art",
+        "url": "https://www.clevelandart.org/art/2020.216"
+      }
+    ],
+    "notes": {
+      "en": "The screen was designed by Paul Fehér, a young designer who came from Paris to work for the Cleveland firm Rose Iron Works. It is made of steel and brass with silver and gold plating. Geometric patterns and simplified plants are typical of Art Deco. The museum compares the central figure to the famous singer Josephine Baker.",
+      "fr": "Le paravent a été dessiné par Paul Fehér, jeune créateur venu de Paris travailler pour l’atelier Rose Iron Works, à Cleveland. Il est en acier et en laiton, avec des placages d’argent et d’or. Les motifs géométriques et les plantes simplifiées sont typiques de l’Art déco. Le musée rapproche la figure centrale de la célèbre chanteuse Joséphine Baker."
+    }
+  }
+]

@@ -1,0 +1,103 @@
+name: Build and test
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - name: Build
+        run: |
+          dotnet build windows/Wallseum.csproj -c Release -o out/app
+          if ($LASTEXITCODE) { exit 1 }
+          Remove-Item -Recurse windows/obj
+          dotnet build windows/Wallseum.csproj -c Release -p:Checks=true -o out/checks
+          if ($LASTEXITCODE) { exit 1 }
+      - name: Run checks on real Windows
+        run: |
+          $failed = $false
+          foreach ($part in 'data', 'render', 'window', 'memory', 'show', 'desktop') {
+            $run = Start-Process 'out/checks/Wallseum.exe' -ArgumentList "results/$part", $part -PassThru
+            if (-not $run.WaitForExit(120000)) { $run.Kill(); $failed = $true; Write-Host "$part timed out" }
+            elseif ($run.ExitCode -ne 0) { $failed = $true }
+            Get-Content "results/$part/rapor.txt" -Encoding utf8
+          }
+          if ($failed) { exit 1 }
+      - name: Start the app and measure it
+        run: |
+          $app = Start-Process 'out/app/Wallseum.exe' -ArgumentList '--background' -PassThru
+          Start-Sleep 10
+          $app.Refresh(); $before = $app.TotalProcessorTime.TotalMilliseconds
+          Start-Sleep 20
+          $app.Refresh()
+          if ($app.HasExited) { Write-Host 'The app closed by itself'; exit 1 }
+          Write-Host ("Idle CPU in 20 s: {0:N0} ms, private memory: {1:N0} MB" -f ($app.TotalProcessorTime.TotalMilliseconds - $before), ($app.PrivateMemorySize64 / 1MB))
+          $app.Kill()
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: windows-results
+          path: |
+            results/**/*.png
+            results/**/rapor.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows-app
+          path: out/app
+
+  mac:
+    runs-on: macos-26
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./build.sh out/Wallseum
+      - name: Package
+        run: |
+          cp LICENSE.md out/Wallseum/LICENSE.txt
+          cp KAYNAKLAR.md out/Wallseum/KAYNAKLAR.txt
+          ditto -c -k --norsrc --keepParent out/Wallseum Wallseum-Mac.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mac-app
+          path: Wallseum-Mac.zip
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [windows, mac]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: windows-app
+          path: package/Wallseum
+      - uses: actions/download-artifact@v4
+        with:
+          name: mac-app
+          path: .
+      - name: Create a draft release
+        run: |
+          cp LICENSE.md package/Wallseum/LICENSE.txt
+          cp KAYNAKLAR.md package/Wallseum/KAYNAKLAR.txt
+          cp windows/README.md package/Wallseum/OKU.txt
+          (cd package && zip -qr ../Wallseum-Windows.zip Wallseum)
+          sha256sum Wallseum-*.zip > SHA256SUMS.txt
+          gh release create "$GITHUB_REF_NAME" Wallseum-Mac.zip Wallseum-Windows.zip SHA256SUMS.txt --draft --title "Wallseum ${GITHUB_REF_NAME#v}" --notes-file docs/release-notes.md
